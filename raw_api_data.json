@@ -2465,6 +2465,38 @@
   },
   {
     "data": {
+      "city_slug": "salzgitter",
+      "geo": null,
+      "observed_at": null,
+      "retrieved_at": "2026-12-01T11:56:29.188419Z",
+      "source": "regionalstatistik",
+      "license_id": "dl_de_by_2_0",
+      "license_tier": "A",
+      "schema_version": 1,
+      "ags": "03102000",
+      "wikidata_qid": "Q3200",
+      "attribution": {
+        "text": "Statistische \u00c4mter des Bundes und der L\u00e4nder",
+        "license_url": "https://www.govdata.de/dl-de/by-2-0",
+        "modified": false
+      },
+      "payload": {
+        "kind": "business_registrations",
+        "registrations": 896,
+        "deregistrations": 662,
+        "balance": 234,
+        "year": 2025
+      },
+      "content_hash": "89b5e476df6555045feddbd6c43a9b7d48355eaf6c79e10140cde315c5a72502",
+      "record_id": "77cfb3a9453b50ed13cb0633c1051173201faebe2c2ca5907541d5fe2a685d72"
+    },
+    "meta": {
+      "correlation_id": "f9cb8ae49b0c48a2a669ae839e6f4066",
+      "source_status": "ok"
+    }
+  },
+  {
+    "data": {
       "city_slug": "siegen",
       "geo": null,
       "observed_at": null,
