@@ -4,7 +4,7 @@
       "city_slug": "berlin",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T09:40:12.797416Z",
+      "retrieved_at": "2026-12-01T08:58:41.114265Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -17,16 +17,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 2092,
-        "other_debtor_insolvencies": 4551,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 43200,
+        "deregistrations": 30284,
+        "balance": 12916,
+        "year": 2025
       },
-      "content_hash": "eecb79b57e0e07df0fb50e6652ae178f18f3dcc05235714d11d6df179fef8a9f",
-      "record_id": "149ee1065bf8837fefc403e637c870a3e7999af9f8378bf7b378f383977c9ae2"
+      "content_hash": "7111e952e5c6ec6ecdfa4387d5f83c2e52558a036555f0e7365e9e0e27744ad7",
+      "record_id": "d1fdbb431614418547ed4631a6fd708873a43541e6e56a076b034860d17d2a20"
     },
     "meta": {
-      "correlation_id": "aac44aea530943a1b66989aa8cd6be04",
+      "correlation_id": "e9aa877e5a984064952d3f2074c15b24",
       "source_status": "ok"
     }
   },
@@ -35,7 +36,7 @@
       "city_slug": "hamburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:51.500291Z",
+      "retrieved_at": "2026-12-01T11:11:15.782496Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -48,16 +49,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 849,
-        "other_debtor_insolvencies": 3209,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 20716,
+        "deregistrations": 13562,
+        "balance": 7154,
+        "year": 2025
       },
-      "content_hash": "ff56254e0c527d038a66c9af20f74993df8ee0c278fc81a14fd2794a159c168c",
-      "record_id": "6551428f1c8fb0a0aa7d6803b3dc02044f3bda8194ba8bc8a27d0d5ac3f179fa"
+      "content_hash": "2737a8d22058decf8c20263c7b1c08dd6e56b037c91bf27f655b69598dcb6064",
+      "record_id": "0972225a0604c122fe4b3e0a6ac10c4d29094c72af6803987dd6444026011e94"
     },
     "meta": {
-      "correlation_id": "2be9ad7e89ae4cb4a9c0523585df5073",
+      "correlation_id": "87d7ddb75d294ec8b3f01f22a492ad78",
       "source_status": "ok"
     }
   },
@@ -66,7 +68,7 @@
       "city_slug": "muenchen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:52.242336Z",
+      "retrieved_at": "2026-12-01T11:11:15.972881Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -79,16 +81,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 497,
-        "other_debtor_insolvencies": 1371,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 15350,
+        "deregistrations": 10245,
+        "balance": 5105,
+        "year": 2025
       },
-      "content_hash": "a3f1eec734a39019622fc66d5f52a9e65f29dc7fe6f86bc82ea40f3abbe123a8",
-      "record_id": "5e63155d126e788801ec508d37a1a90231d57eb105dcf2b336214211f1400072"
+      "content_hash": "ee73f90c8b82a331ac59038392aead7c3cb82c2d34de144763f13cd4cbd40f64",
+      "record_id": "aadc3ec4dcdbc937799b88504755791252b55c7157a5473d077e4fb88306850a"
     },
     "meta": {
-      "correlation_id": "877a0ca0482a455b9dafedfee49fff4f",
+      "correlation_id": "93fc30d9e40b4dc19579716e9631c9e6",
       "source_status": "ok"
     }
   },
@@ -97,7 +100,7 @@
       "city_slug": "koeln",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:52.645113Z",
+      "retrieved_at": "2026-12-01T11:08:01.676372Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -110,16 +113,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 427,
-        "other_debtor_insolvencies": 1612,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 12360,
+        "deregistrations": 8061,
+        "balance": 4299,
+        "year": 2025
       },
-      "content_hash": "6272672a249cb22d87334bd06ad3055650e8f7708f7fdfb320f378d1167f7ca7",
-      "record_id": "0a1e3872ecb167e27dd9e35c3453989daeeb4c620039d3ccb027c64a460f8748"
+      "content_hash": "012c7c3b8362822e0ad638429de49ab5a42a40f0af65117f51a830d4ca5d350e",
+      "record_id": "a6050d4dd121549acd6434d8a2cfb05593bf915c62f0196578b3a2e2e5dcb792"
     },
     "meta": {
-      "correlation_id": "f16a0af393d444c4bfea553ae9cfe1a9",
+      "correlation_id": "6e982a3ac50d4d389741b2a76949c065",
       "source_status": "ok"
     }
   },
@@ -128,7 +132,7 @@
       "city_slug": "frankfurt-am-main",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:53.246349Z",
+      "retrieved_at": "2026-12-01T11:11:16.203074Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -141,16 +145,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 365,
-        "other_debtor_insolvencies": 1014,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 7656,
+        "deregistrations": 5333,
+        "balance": 2323,
+        "year": 2025
       },
-      "content_hash": "3b2d5a1c7c70639c1bc0b659f3122c5a9369bd5c9678c8aff3e4ec69caa36f23",
-      "record_id": "ba4c30f7c8cbed9c583ca3b4102f628c906a4bef572a6041219ca11c9fd9fece"
+      "content_hash": "04e00a62c63ba8df6f68be5dcbc15aa983074c6cb85bcc291c3b0a4d30fec3be",
+      "record_id": "24262a0e0b6bfa06edc8c79685c1782e58eef7121fbf12b639e3a532bd373be7"
     },
     "meta": {
-      "correlation_id": "af42fe1cc14c4c6d80354e4eb8bb808d",
+      "correlation_id": "4b049bf07f05420da0a9b4d93f880b80",
       "source_status": "ok"
     }
   },
@@ -159,7 +164,7 @@
       "city_slug": "stuttgart",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:53.697068Z",
+      "retrieved_at": "2026-12-01T11:11:16.349375Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -172,16 +177,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 148,
-        "other_debtor_insolvencies": 581,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4724,
+        "deregistrations": 3408,
+        "balance": 1316,
+        "year": 2025
       },
-      "content_hash": "d53ae909660d964f9c7eb22eb516b8f57db32a429c270cb038dc7e75b9847380",
-      "record_id": "998f1466006985a3a320833cd81ecf5bea3523dc8cdb159861685f9ebd2f394e"
+      "content_hash": "4522acbe61eb4301f684b7f26451a44295c6e21b8411ab5bc40fd851bcada1e5",
+      "record_id": "598709a876a8758495f9eed8dc203388db3da246a1d3efa595332963f6cc475a"
     },
     "meta": {
-      "correlation_id": "ea513dcaf5574a23832b321e361d0a2e",
+      "correlation_id": "d3b67944c0b1422d86ac4b37749fb7c8",
       "source_status": "ok"
     }
   },
@@ -190,7 +196,7 @@
       "city_slug": "duesseldorf",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:54.282864Z",
+      "retrieved_at": "2026-12-01T11:11:16.494438Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -203,16 +209,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 355,
-        "other_debtor_insolvencies": 731,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 7366,
+        "deregistrations": 5608,
+        "balance": 1758,
+        "year": 2025
       },
-      "content_hash": "6f0c5a09e2b25995cc0989073dd1b0208b49ee0a5c016ef1a03dc87b3809be31",
-      "record_id": "b2fb5e5bdb34d0893ad514ff6d16baa69651b11fadbbcbbcfae3dac503501c57"
+      "content_hash": "6fff4a976b69593fdadc09cae64a0167b9eaa4e958783244956f00a43e8d64e8",
+      "record_id": "2d9fd4dda85360c335b60e61df9d5c4bb200d17ab67a7940233739bef5d31e10"
     },
     "meta": {
-      "correlation_id": "d1740e1d9778483f8b1131f04be38199",
+      "correlation_id": "83064263e64c4fd98a146608609762aa",
       "source_status": "ok"
     }
   },
@@ -221,7 +228,7 @@
       "city_slug": "leipzig",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:55.721031Z",
+      "retrieved_at": "2026-12-01T11:11:16.669010Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -234,16 +241,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 196,
-        "other_debtor_insolvencies": 1164,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 5562,
+        "deregistrations": 4580,
+        "balance": 982,
+        "year": 2025
       },
-      "content_hash": "6c1c415f1d5561fa0874082427a2db7d87b69c1a7dbb68a3486aa5526bd8cdd4",
-      "record_id": "0e85cec905d3670ecd1c29010729ec4cd39639467b16fbeabd5a85db7be825e6"
+      "content_hash": "119f581e84bf4b9c1760e855deed6c9fc163682022427f71cc85b4bbbe530df0",
+      "record_id": "c830983ad4596fa3ded5124bdae069c99a0fa59613191bd79c6779cf12ccd402"
     },
     "meta": {
-      "correlation_id": "daafe339ee1242c68aada4c59380cfa4",
+      "correlation_id": "7d832b747d6e4a2090d6f733cdad9e90",
       "source_status": "ok"
     }
   },
@@ -252,7 +260,7 @@
       "city_slug": "dortmund",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:55.999252Z",
+      "retrieved_at": "2026-12-01T11:11:16.821719Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -265,16 +273,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 173,
-        "other_debtor_insolvencies": 897,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 5069,
+        "deregistrations": 3857,
+        "balance": 1212,
+        "year": 2025
       },
-      "content_hash": "b7b5c5f99e1cd213bb32bb4f39ae6e220c38ae7b923bb91bc003a5d16b178a49",
-      "record_id": "5e37127fe543e267f611c802098c82754d766771ea85652ac577056a1f570a94"
+      "content_hash": "1d2c2e4ba297992921ca85b2ce944be43449e5930edff42fcbc4d558236eaabc",
+      "record_id": "8ec75d066f1d68d0780f5779045f68c33bdfe8b894fc9030969fb21f9a9944a7"
     },
     "meta": {
-      "correlation_id": "908bdaff07bb4d42a409394c5864cdf7",
+      "correlation_id": "7f522ffbb42f4b2faeef724f1d7ceedf",
       "source_status": "ok"
     }
   },
@@ -283,7 +292,7 @@
       "city_slug": "essen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:56.702726Z",
+      "retrieved_at": "2026-12-01T11:11:16.996825Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -296,16 +305,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 256,
-        "other_debtor_insolvencies": 886,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 7459,
+        "deregistrations": 4630,
+        "balance": 2829,
+        "year": 2025
       },
-      "content_hash": "15808b50e9012b8e267a1a80ae3fa8539ba8fdcdfb908717b727d6d87904337f",
-      "record_id": "dc92a36b19a35f382571fea6181196aa7d88f521304f5beffa147a62be81ba80"
+      "content_hash": "fa55d2fef4e0cf59081d85404c4e2fe5776667b0ee7ea1de6907e3779d772e6d",
+      "record_id": "16a6fe2b79b383c0bc024673188acc9f3434cf8c161f6a8964842395e6b3b2ef"
     },
     "meta": {
-      "correlation_id": "f4b4556288b540039d63676faa0a40d8",
+      "correlation_id": "b1416b6456c740b98c7ab97fdb36a278",
       "source_status": "ok"
     }
   },
@@ -314,7 +324,7 @@
       "city_slug": "bremen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:05:59.614367Z",
+      "retrieved_at": "2026-12-01T11:11:17.194000Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -327,16 +337,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 146,
-        "other_debtor_insolvencies": 1123,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4992,
+        "deregistrations": 3811,
+        "balance": 1181,
+        "year": 2025
       },
-      "content_hash": "6bba5fc84454fffccca78f7d0b7e1e45c17e49f0cf36757c2f9724b4976fd3ee",
-      "record_id": "ea44e8f417a7e9ff068b3166c285b649ac581e831c96116ac8b6fe900cea6693"
+      "content_hash": "4f7e2a10c4000f1b349ff3ceef2c5cf8295cfeeae7572cc047934c3ea1dff3c0",
+      "record_id": "994946262c4dc26921b922c0e0f1ccf5dcb267c9ab71a26e9484ba049d11b3ef"
     },
     "meta": {
-      "correlation_id": "d547ebd1148649a3a8ec874865028df1",
+      "correlation_id": "9192ff9610944490b584928b6a12ccca",
       "source_status": "ok"
     }
   },
@@ -345,7 +356,7 @@
       "city_slug": "dresden",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:01.654243Z",
+      "retrieved_at": "2026-12-01T11:11:17.336241Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -358,16 +369,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 173,
-        "other_debtor_insolvencies": 543,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4345,
+        "deregistrations": 3420,
+        "balance": 925,
+        "year": 2025
       },
-      "content_hash": "89954ec7be1592a7ae9f6afb078c19150d22c8fbd669aa5511b070067d8c4927",
-      "record_id": "9798eabb858e72373ac99dffff1b7e4a75c49f3b6ecebaa92effe0ae8f0d14a9"
+      "content_hash": "50acb168a2f5f4622ccb99302b508aa7d0e7b647d12cc61f2d453a812435de92",
+      "record_id": "dfdd1a1126437975140e576df045bfcbcf103485523f784d1884e34594274f3c"
     },
     "meta": {
-      "correlation_id": "61923acd66a94ca7868fb9ab2f7d404d",
+      "correlation_id": "9615023aba90445293c8c4c42e1b9206",
       "source_status": "ok"
     }
   },
@@ -376,7 +388,7 @@
       "city_slug": "hannover",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:02.701958Z",
+      "retrieved_at": "2026-12-01T11:11:32.407832Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -389,16 +401,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 291,
-        "other_debtor_insolvencies": 1847,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 10921,
+        "deregistrations": 7800,
+        "balance": 3121,
+        "year": 2025
       },
-      "content_hash": "1abdcdffe00f2f5ace9c5d1d9fa3972ac897f8d33e7f627b3794906d7da2d3c2",
-      "record_id": "5ac7392b5a41e04d458daeb0c5b0c5f665e03943e3a331f6619b4b77de6ad5db"
+      "content_hash": "674fc82f37e00a652d22d12120643e0eba50becac2ea3ae67b66a54c4bfcc268",
+      "record_id": "b0466dd853b1692dd056f88feb787e9a83029483c9c5e684bffb8483950cd6e6"
     },
     "meta": {
-      "correlation_id": "2c5ceed9caf34a909f599ef9b84facb9",
+      "correlation_id": "76c297b0292a46b982116d5a5d6cb057",
       "source_status": "ok"
     }
   },
@@ -407,7 +420,7 @@
       "city_slug": "nuernberg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:03.249987Z",
+      "retrieved_at": "2026-12-01T11:11:39.764143Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -420,16 +433,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 251,
-        "other_debtor_insolvencies": 776,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 5188,
+        "deregistrations": 4258,
+        "balance": 930,
+        "year": 2025
       },
-      "content_hash": "60012c2c8cb94e013faae6cef3647ede871b45820131c4e35fc4c35db40d3f8a",
-      "record_id": "a024a0a85edaf0c80f13fc02fa504a3a61a56cee2bce91f37cd6c322a8ba6771"
+      "content_hash": "fc3e2d5160b03fa28cf823a5f77e68e42aac5ec141b01ef4326328486597122d",
+      "record_id": "ca50877439d9825c31daf2a1554245e953b1bcf342e7cb8e1ed301fbca638935"
     },
     "meta": {
-      "correlation_id": "079678a7934941afbf37903f4ec6d685",
+      "correlation_id": "bfeef52b892d4363a9b6802ecf9682a1",
       "source_status": "ok"
     }
   },
@@ -438,7 +452,7 @@
       "city_slug": "duisburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:04.127625Z",
+      "retrieved_at": "2026-12-01T11:11:39.944675Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -451,16 +465,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 139,
-        "other_debtor_insolvencies": 721,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4478,
+        "deregistrations": 3826,
+        "balance": 652,
+        "year": 2025
       },
-      "content_hash": "4b2d185ecf9b4a4511e5caacc84661594dd9b316675a84c65c1bbd0acd8454ec",
-      "record_id": "857154d2b0d5bbd08f2cb162b2c8607cbf621177ad84ad2dd4a164fc00f443a2"
+      "content_hash": "a60161415237d55375402901093bd218f3d7336a0424bf55bda9740ee27698ff",
+      "record_id": "7a5ca34ad08e81f8742056a951ce78b36e9004d811714c0a4a35303836a5a724"
     },
     "meta": {
-      "correlation_id": "79525fe5cdf8438595cffe863f3ea9d1",
+      "correlation_id": "272bc5cd39994fa59475e418ec6256c6",
       "source_status": "ok"
     }
   },
@@ -469,7 +484,7 @@
       "city_slug": "bochum",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:05.184276Z",
+      "retrieved_at": "2026-12-01T11:11:40.118009Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -482,16 +497,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 142,
-        "other_debtor_insolvencies": 548,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3115,
+        "deregistrations": 2483,
+        "balance": 632,
+        "year": 2025
       },
-      "content_hash": "47d59b1795740b97ab59fc06e64c4f7eaa97b8854558cde5cad73bd77de74ac7",
-      "record_id": "05087c2fa9f4929ebcbb5faefdeed78e33a24033740148cc9230781a8b07e074"
+      "content_hash": "ea3fe42bdaa32380f6eb2339076765acc5983eee877695345eb8a6456cc24140",
+      "record_id": "c5f216406fa32885cc4c98722a1e1891909c0f0fd247683a032e68569e04e0c4"
     },
     "meta": {
-      "correlation_id": "0e56b9d776744039bae3617c62c85eef",
+      "correlation_id": "b4c891db10c54b92bdc1c9a887969ae9",
       "source_status": "ok"
     }
   },
@@ -500,7 +516,7 @@
       "city_slug": "wuppertal",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:05.759191Z",
+      "retrieved_at": "2026-12-01T11:11:40.340227Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -513,16 +529,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 128,
-        "other_debtor_insolvencies": 672,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3210,
+        "deregistrations": 2980,
+        "balance": 230,
+        "year": 2025
       },
-      "content_hash": "affba466ee1878d7f00fb632fb447c794fedc2eca7e0187af82305774f138726",
-      "record_id": "b33cb88c77468f3788e153a8240941afa4e9707e3f4aca996a51213e4e5c010b"
+      "content_hash": "e4ff6219eafec2664a26c600aa56ea4ba83a8ef38d5c9f96a27bd97e74a02790",
+      "record_id": "ce63bebe5a346a4404d98cbebb5586069a25653c6514251b696516d9e9c035db"
     },
     "meta": {
-      "correlation_id": "855259e831f14ae59ba3ea2d6c13e2c1",
+      "correlation_id": "0f9098fc7faf434cb8752ac07db75b40",
       "source_status": "ok"
     }
   },
@@ -531,7 +548,7 @@
       "city_slug": "bielefeld",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:06.584681Z",
+      "retrieved_at": "2026-12-01T11:11:40.519903Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -544,16 +561,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 101,
-        "other_debtor_insolvencies": 399,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2965,
+        "deregistrations": 2478,
+        "balance": 487,
+        "year": 2025
       },
-      "content_hash": "58ac47408d5e9e2c5598d16d08a7327723eca9c6280812ac956919d29745e47d",
-      "record_id": "792962df2ff76bd9367d12cf9932b696ff6ccdf7fe2ba4bbc0ea5475561f36af"
+      "content_hash": "0b2d10ff8e77143641a720d404664cd6ceacc668be63341f9e4fb3d6a8e84f3f",
+      "record_id": "c3fd3409530a9631cd1e8f85c32cb4ef5a8a1de6726259b2bec8d3f687226174"
     },
     "meta": {
-      "correlation_id": "1fdde5780c6149209c911f2cc7f9ca13",
+      "correlation_id": "9a578ebd651a405aa81410637ec9f58d",
       "source_status": "ok"
     }
   },
@@ -562,7 +580,7 @@
       "city_slug": "bonn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:07.159995Z",
+      "retrieved_at": "2026-12-01T11:11:40.649440Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -575,16 +593,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 110,
-        "other_debtor_insolvencies": 257,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3070,
+        "deregistrations": 2949,
+        "balance": 121,
+        "year": 2025
       },
-      "content_hash": "739cbb62b887d667a676f512a8ad4b63a459a19b3647e5ea9af368090e4da15b",
-      "record_id": "c15a53c5aa42a4b7e9b5c715ca8df3aef82964c3f6371c87f527b09788a163ce"
+      "content_hash": "a6d08db4168b5b9ee1b180fd05048bcad22a9816208eaf0fd57a82a78c5489ec",
+      "record_id": "fbe9c17505cbe885810c4a6ce7b67e66d1be7505fb93fc73afb3a43662b733d7"
     },
     "meta": {
-      "correlation_id": "087288c208c44d98afc66065f9e6d237",
+      "correlation_id": "fc72d76c25cd45878d268a3f40eeed1c",
       "source_status": "ok"
     }
   },
@@ -593,7 +612,7 @@
       "city_slug": "muenster",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:07.402667Z",
+      "retrieved_at": "2026-12-01T11:11:40.754836Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -606,16 +625,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 106,
-        "other_debtor_insolvencies": 233,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2449,
+        "deregistrations": 1703,
+        "balance": 746,
+        "year": 2025
       },
-      "content_hash": "c365b865fb0eced6235e824f250f7049806e7d3cc3f1ab280ec2948bc82761f4",
-      "record_id": "447b645447b8ed673f2df9e1b26b97a4cdd1ea2a6f590802c07c4a2f24f47695"
+      "content_hash": "ff66da7c231a7d3d3fefb7ac7a23ef9d57457970bb0f6d95414e22f618571f0b",
+      "record_id": "452317ac49830a13e75043a73eb4d4f6d1c8aa8aa17b5e5ed978f76033ae69e9"
     },
     "meta": {
-      "correlation_id": "5beede8a79bb4b31b31f34e2b0e78610",
+      "correlation_id": "9dd15ed9ea8c4207a227889a5ee50f95",
       "source_status": "ok"
     }
   },
@@ -624,7 +644,7 @@
       "city_slug": "wiesbaden",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:09.882788Z",
+      "retrieved_at": "2026-12-01T11:11:40.946879Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -637,16 +657,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 101,
-        "other_debtor_insolvencies": 457,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3309,
+        "deregistrations": 2876,
+        "balance": 433,
+        "year": 2025
       },
-      "content_hash": "62e6cfbdc1a1cfd79d051a7fb2d6ba1ebb192e1f96883c3885bea751beb58e89",
-      "record_id": "5a1da01f684a04e7ae241ae3ae6b6c1266b33faed67b5a0fe763104fff25947f"
+      "content_hash": "2bd375c7796f145825742f33b237fee9daac2f12fa2b8c069ba842b24e1408ee",
+      "record_id": "a32cb66118292a56cf640b883bea442735ecb4230aea3192612135a1bba9a8ce"
     },
     "meta": {
-      "correlation_id": "53f3df9d7b2e4741bc4c9d14d25baf9b",
+      "correlation_id": "89eef44982c14eebb85dc3f3028136e2",
       "source_status": "ok"
     }
   },
@@ -655,7 +676,7 @@
       "city_slug": "kiel",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:10.724021Z",
+      "retrieved_at": "2026-12-01T11:11:41.150223Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -668,16 +689,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 49,
-        "other_debtor_insolvencies": 361,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2372,
+        "deregistrations": 1715,
+        "balance": 657,
+        "year": 2025
       },
-      "content_hash": "8168b63d885353f1272d2d3cdb328e9b4b4f3c489569ce780231198f4d94eec5",
-      "record_id": "77cb795ee3be57486fda6113b88820904abebd02cdc24ff7fc7aeaafd97f4b3f"
+      "content_hash": "435655a592a70000aa927f2164f5ac934bd9b520026824bf70e9e56075e90b03",
+      "record_id": "ab1f7c383df7e58e53bbd8e5e81c033eab637e4c03ad2f696c30c2b3c3535f8b"
     },
     "meta": {
-      "correlation_id": "834c293d37904d33afbb588e1fbb260c",
+      "correlation_id": "d0b582b620024ce39f7dc17cb9a230e0",
       "source_status": "ok"
     }
   },
@@ -686,7 +708,7 @@
       "city_slug": "mainz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:11.448742Z",
+      "retrieved_at": "2026-12-01T11:11:41.360736Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -699,16 +721,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 48,
-        "other_debtor_insolvencies": 202,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2020,
+        "deregistrations": 1696,
+        "balance": 324,
+        "year": 2025
       },
-      "content_hash": "ec9c745a7d4bc1900a825806ae2bf4d2bb0a489700f460e89488d29de3869deb",
-      "record_id": "5695ab61c46b38f1512e04c670f778367e2057a2a44c1f03a44eb65d6919747c"
+      "content_hash": "d1eb0c0ed0670522b7aa672a3968c10c62b94e02d7398ccf19f8132c25fc5cb6",
+      "record_id": "703587c31ba265b68aa152ca859e89912701338f031ba337584fa357cc59a755"
     },
     "meta": {
-      "correlation_id": "962f88371035489da7eed9f82e5a4fe2",
+      "correlation_id": "bd0b4cb57cfe4282b329f84eda6fefe3",
       "source_status": "ok"
     }
   },
@@ -717,7 +740,7 @@
       "city_slug": "magdeburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:12.421484Z",
+      "retrieved_at": "2026-12-01T11:11:41.579385Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -730,16 +753,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 47,
-        "other_debtor_insolvencies": 330,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1641,
+        "deregistrations": 1415,
+        "balance": 226,
+        "year": 2025
       },
-      "content_hash": "0ba982fd5514d3add6602527211a9a741d6296e64782d29d123074a201ad65fc",
-      "record_id": "0ebbac219f0f47cd329a9542c3bc0aa81740f5fee031499bad6ee6e5aaf385c2"
+      "content_hash": "b61047f12a6324bf28cddb9a1d944761c3c5316dce26ace010740f7e1a22dfca",
+      "record_id": "0fa76fec73cb23d89000f01d32928837464804e40ca5bda0a49a3826d7e62cb5"
     },
     "meta": {
-      "correlation_id": "ba7ef39c69674257a21c784bc86abab7",
+      "correlation_id": "708f95105a03499cb25f7b05e14905ce",
       "source_status": "ok"
     }
   },
@@ -748,7 +772,7 @@
       "city_slug": "erfurt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:13.145939Z",
+      "retrieved_at": "2026-12-01T11:11:41.757992Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -761,16 +785,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 24,
-        "other_debtor_insolvencies": 265,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1595,
+        "deregistrations": 1562,
+        "balance": 33,
+        "year": 2025
       },
-      "content_hash": "edc5e33fb5d4c29a8f7bbcc772874768137067a162afcbcce59025ddbf66e2d0",
-      "record_id": "5c2859bfa07cc2343fe6a2de66b00760abe43c964c31003ef790224d9c93536a"
+      "content_hash": "ef167ab787d3366a3ff29f0ef4c0356d3ec26c286b1948363d74665d4c9b5d1c",
+      "record_id": "6e59e9fc7fa9d55b881fb533bf40b594925477c775e006e4f87606af0f67d5ba"
     },
     "meta": {
-      "correlation_id": "d8c8cb258e764ade81107c999b097f53",
+      "correlation_id": "018732718a864430b52674a38b9ec22c",
       "source_status": "ok"
     }
   },
@@ -779,7 +804,7 @@
       "city_slug": "potsdam",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:14.455849Z",
+      "retrieved_at": "2026-12-01T11:11:41.960453Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -792,16 +817,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 45,
-        "other_debtor_insolvencies": 243,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1451,
+        "deregistrations": 1134,
+        "balance": 317,
+        "year": 2025
       },
-      "content_hash": "c40a1d12abc383bed0aabafad5e5a19f5dbc8c25d5be446cede89d1f142ef7a7",
-      "record_id": "1a3e075621f94abb7364eb11ba7e7adbc02be4d23089a795e938177640fd57f0"
+      "content_hash": "84c71c0a7a91b3d8b4fb7a1f0ef9882aad961439abdac5bbf7d793001e657eff",
+      "record_id": "f5eed9bff6245bfc9711723f00cb0616fb3a94ac24194eea2aaaefc551974c7d"
     },
     "meta": {
-      "correlation_id": "645cf88e46d046b5a918d7e0b2e96823",
+      "correlation_id": "231092971b99486f8ad93000728e1bc5",
       "source_status": "ok"
     }
   },
@@ -810,7 +836,7 @@
       "city_slug": "saarbruecken",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:14.761683Z",
+      "retrieved_at": "2026-12-01T11:11:42.121080Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -823,16 +849,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 97,
-        "other_debtor_insolvencies": 527,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2871,
+        "deregistrations": 2551,
+        "balance": 320,
+        "year": 2025
       },
-      "content_hash": "2611503a2407de8dc0948e279f34c20faad1f5bd0723a3c52a2f2d113576187a",
-      "record_id": "8a2d547325926aa2ae2fb25cd0df6977ba211d9108f905c6ae060d8fd3b87af6"
+      "content_hash": "d845eeff77c519f62552c1e9dd7b171704c5998d89ee465251ff9e5feeef3f00",
+      "record_id": "c706bd72ccaed85b8705d923ff321c5de604e90b9466dfca26b5141af0e59f79"
     },
     "meta": {
-      "correlation_id": "273c5b917a89431bb2543328581e4f74",
+      "correlation_id": "f025c7c7b8a945ea9bce0cf8a4d451b5",
       "source_status": "ok"
     }
   },
@@ -841,7 +868,7 @@
       "city_slug": "schwerin",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:15.418987Z",
+      "retrieved_at": "2026-12-01T11:11:42.294308Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -854,16 +881,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 10,
-        "other_debtor_insolvencies": 201,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 661,
+        "deregistrations": 535,
+        "balance": 126,
+        "year": 2025
       },
-      "content_hash": "246d2a2963f35acf091281271da2be24e41a77c6b16ab990ed4383132c75f646",
-      "record_id": "9e6d91765f5eb48825fa539b819e240a9c1371e409121118aa77ed7ce19195aa"
+      "content_hash": "4aeab44dddf0615cc9d5d78a7e5c15f95abf0ed7718a8ddfdc872a60ba831dc8",
+      "record_id": "1ca9d111421967714fb6f7d638725bbb85df4a591b9e6c0f689e9fd9404f53fc"
     },
     "meta": {
-      "correlation_id": "a30ffef6ae8d4b8ab9506bfd336576f2",
+      "correlation_id": "ff8b13f6d64f40a7b37b97aac3847ebf",
       "source_status": "ok"
     }
   },
@@ -872,7 +900,7 @@
       "city_slug": "aachen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:16.472542Z",
+      "retrieved_at": "2026-12-01T11:11:44.171818Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -885,16 +913,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 137,
-        "other_debtor_insolvencies": 891,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4916,
+        "deregistrations": 3969,
+        "balance": 947,
+        "year": 2025
       },
-      "content_hash": "bfe04d459887d5d1220447417cbb6578993e2534dcd099c92c88c20be02ad2ad",
-      "record_id": "2f08b4d5dfe77db01c4dee92028e948b215ba89b5d3c957f334fc7bbe3528535"
+      "content_hash": "881a321658cac03a747376a474db0afd23d95fed7a8993207c0f61e9169c7480",
+      "record_id": "ab494f9ccb67a86bf421bdef652f918e63b2fb530498780f6062baae8c1b314c"
     },
     "meta": {
-      "correlation_id": "36625321dab74dafa5ae1f864401992c",
+      "correlation_id": "ca442448e2cc4b8486cac4fa170c0438",
       "source_status": "ok"
     }
   },
@@ -903,7 +932,7 @@
       "city_slug": "augsburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:17.217603Z",
+      "retrieved_at": "2026-12-01T11:11:44.341052Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -916,16 +945,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 101,
-        "other_debtor_insolvencies": 391,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3005,
+        "deregistrations": 2109,
+        "balance": 896,
+        "year": 2025
       },
-      "content_hash": "6900c98711840c124a40504f9527b68f71c5c017d4c391e6d611c99205c29fdd",
-      "record_id": "814e66e26d66484a44d6bf819f67b7a7ca04dec446dd3d44cc11843f5708d1e7"
+      "content_hash": "3d5e5491fe863713475968a50027104695ecaf49d6b6dc71bea5d82c69715579",
+      "record_id": "7e99bfa8d2ff34e66c6093f5dd77d1dea1241a0d0bbeda112c8a318dea2a12f7"
     },
     "meta": {
-      "correlation_id": "2c24cb2290be4731b484c21f32010330",
+      "correlation_id": "f9c1d738ee314f7ea0adef9dc661a251",
       "source_status": "ok"
     }
   },
@@ -934,7 +964,7 @@
       "city_slug": "bergisch-gladbach",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:18.679211Z",
+      "retrieved_at": "2026-12-01T11:11:44.521589Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -947,16 +977,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 65,
-        "other_debtor_insolvencies": 273,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2444,
+        "deregistrations": 2025,
+        "balance": 419,
+        "year": 2025
       },
-      "content_hash": "43cd46b1f92a219f299c0b4a0fcec8c8b2f56da4e938b5fd8e3b34582e7be346",
-      "record_id": "5fca9b4581794ac83366224198f21a74ff073bb8eb1b57873f9bdd87838c2597"
+      "content_hash": "98db7f2735784534bd26c78cbe42a543f13584d5083bde1c3151b26aafb656cc",
+      "record_id": "345c40f6f7a00bdd2c79b5df61ec0ab4609f3e0d600e78a2051211d7f06cae3c"
     },
     "meta": {
-      "correlation_id": "527ee540ab124a7685a2bdda61d4209e",
+      "correlation_id": "e789b1884c664befb40785daca1b5c29",
       "source_status": "ok"
     }
   },
@@ -965,7 +996,7 @@
       "city_slug": "bottrop",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:19.473184Z",
+      "retrieved_at": "2026-12-01T11:11:44.746380Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -978,16 +1009,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 35,
-        "other_debtor_insolvencies": 172,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 870,
+        "deregistrations": 712,
+        "balance": 158,
+        "year": 2025
       },
-      "content_hash": "c54fa08a031298cf026fe06b7fd6e499a52f562f0e4509781a1aacd2e939e096",
-      "record_id": "9c83a2739c15833d4a9a09dd90ee8641d67a7438af78f0523ecf0707d3849bb4"
+      "content_hash": "22d8546fa778cfd1d5be935c78c40df06400e38494f5598c05d39311b711fe7f",
+      "record_id": "5b4e5aa09b9d19bd1c12321da3da9551c65ada6fc0e0bb01b2f85c012488c61d"
     },
     "meta": {
-      "correlation_id": "1e83a24e7d004268a5b825d4864968bf",
+      "correlation_id": "362d9cf419104294afcb92a75d3504ab",
       "source_status": "ok"
     }
   },
@@ -996,7 +1028,7 @@
       "city_slug": "braunschweig",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:20.379928Z",
+      "retrieved_at": "2026-12-01T11:11:44.951724Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1009,16 +1041,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 56,
-        "other_debtor_insolvencies": 407,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2011,
+        "deregistrations": 1495,
+        "balance": 516,
+        "year": 2025
       },
-      "content_hash": "b2dc1a114acb0350e828b1efa5a4a349df036e2f4426c606d360d1725402ccf1",
-      "record_id": "7d5bcada248cdaa725abe32d67875ecf14f6232bd923a98a45113dcc429129dc"
+      "content_hash": "62743ad3bc64b04ddf152d5755a947387d4915e8db6bfed4204289c265e415bd",
+      "record_id": "c7be57254f3b203bf80612a6f001dbeb354c182f7c191dc903825627b5cf6cbe"
     },
     "meta": {
-      "correlation_id": "b578f8b623f24aedb7d35b67087ff689",
+      "correlation_id": "e4cc429aec3b410e831187828416d2d3",
       "source_status": "ok"
     }
   },
@@ -1027,7 +1060,7 @@
       "city_slug": "bremerhaven",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:20.568005Z",
+      "retrieved_at": "2026-12-01T11:11:45.061739Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1040,16 +1073,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 32,
-        "other_debtor_insolvencies": 367,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1001,
+        "deregistrations": 921,
+        "balance": 80,
+        "year": 2025
       },
-      "content_hash": "d6d73703201e4202e37ad0264ccc349966f1b29c2b97d33db6484860432002e7",
-      "record_id": "6935d86c78ca631376af2ae5e4ba58072999774c5440fcec44c6ac0e41d18b96"
+      "content_hash": "5c8556741402298a603646bb9c819cc3ec37369df3a89b39cac56fb657dd11e3",
+      "record_id": "bcbf20c55855dc208d5b08d62853063880ad4c021eba9a1309359bd0f95b594f"
     },
     "meta": {
-      "correlation_id": "7e2a5e5c01ba45c28f8ea51f51c54f12",
+      "correlation_id": "3852054f1f7d4c2aa084ffa82cdb592e",
       "source_status": "ok"
     }
   },
@@ -1058,7 +1092,7 @@
       "city_slug": "chemnitz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:21.332797Z",
+      "retrieved_at": "2026-12-01T11:11:45.252952Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1071,16 +1105,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 60,
-        "other_debtor_insolvencies": 532,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2196,
+        "deregistrations": 1656,
+        "balance": 540,
+        "year": 2025
       },
-      "content_hash": "6dfebdd832297bfccd7e54952e9140898d2b8832bb3a846462099cf97c674afc",
-      "record_id": "043e361889e6f127d522b73463d9d8df0bd797c6f89bfbf0c24d99ed761daa90"
+      "content_hash": "7429ac421d0487203701c1ce915e46195756c79ecd7db029cca493a04fac5c9f",
+      "record_id": "bb40ab3a3423ef102ee40bb52e91c46ab5b9d041c7e5d4f821a86672ceed6e6e"
     },
     "meta": {
-      "correlation_id": "88610dcb2387478d9983e3db71eb7801",
+      "correlation_id": "9c633c6e554248149eed1757f11bc190",
       "source_status": "ok"
     }
   },
@@ -1089,7 +1124,7 @@
       "city_slug": "cottbus",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:21.735386Z",
+      "retrieved_at": "2026-12-01T11:11:45.454677Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1102,16 +1137,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 13,
-        "other_debtor_insolvencies": 219,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 626,
+        "deregistrations": 565,
+        "balance": 61,
+        "year": 2025
       },
-      "content_hash": "d4149541a8fec3b49bd57f20bea8a64624b09e42e8899946fc3289939876ebb0",
-      "record_id": "b9402fa141ea72cb711446921007fe9a3b82dde3e5fd561ba53714ec90b0e215"
+      "content_hash": "cfbcd587a2016850df41ed2140679d8b8c3962272e89b38ff6808df0f334c637",
+      "record_id": "b85a0516be9c308b05f4fa73dfc798fe15105171d76dce6b56b92bde441a3e28"
     },
     "meta": {
-      "correlation_id": "f33d01a25f8d4f4895c816fc0032c753",
+      "correlation_id": "5cadd16ea13043f5b19b84cb5c5f0cb5",
       "source_status": "ok"
     }
   },
@@ -1120,7 +1156,7 @@
       "city_slug": "darmstadt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:22.771268Z",
+      "retrieved_at": "2026-12-01T11:11:45.660026Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1133,16 +1169,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 37,
-        "other_debtor_insolvencies": 160,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1499,
+        "deregistrations": 1105,
+        "balance": 394,
+        "year": 2025
       },
-      "content_hash": "e8934fb4636736fad9d44a33648970ae06b9af86a720df02bf347ded951450e1",
-      "record_id": "ca3bf34a1e6fc50b12e157b36319dbef01369dc388eb3d213bd6a842fc66d744"
+      "content_hash": "1e0b61be1cf2ad4486750a15931cc248a1f4f2810e5b420540d180e1b445b3a2",
+      "record_id": "199c07c2bb03937a0188414987567ffd7f1ac33123365789a4b2415b34a971b6"
     },
     "meta": {
-      "correlation_id": "13e6a2f1de314c05965af2578bb36385",
+      "correlation_id": "f392999c36d44839ae88d85010547260",
       "source_status": "ok"
     }
   },
@@ -1151,7 +1188,7 @@
       "city_slug": "erlangen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:24.900420Z",
+      "retrieved_at": "2026-12-01T11:11:45.900729Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1164,16 +1201,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 18,
-        "other_debtor_insolvencies": 88,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 775,
+        "deregistrations": 629,
+        "balance": 146,
+        "year": 2025
       },
-      "content_hash": "782d6b78884cdb8c5b7f90aabe44f32c6c00b2da604c2e08297ca984d5287301",
-      "record_id": "6e1f9bb707603864a292c6d07ee97625ad99627de041b33a204008693fbc6ba0"
+      "content_hash": "ab52cc9127bca432be28b83b3c5ac65d0186163901f581776ca6a539ad9ea4ad",
+      "record_id": "54358add4553c40485dbf9f83a15b004bee6e0afea26a45d0d5a85321c0fec83"
     },
     "meta": {
-      "correlation_id": "fc9c0fa3d9af4892966efba1ac736acc",
+      "correlation_id": "576bce45cc0a4616b4f8916a5a77bfba",
       "source_status": "ok"
     }
   },
@@ -1182,7 +1220,7 @@
       "city_slug": "freiburg-im-breisgau",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:25.657897Z",
+      "retrieved_at": "2026-12-01T11:11:46.081537Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1195,16 +1233,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 61,
-        "other_debtor_insolvencies": 166,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1955,
+        "deregistrations": 1337,
+        "balance": 618,
+        "year": 2025
       },
-      "content_hash": "449c4db50ef1e479a67d0a25416b09f2a5aeb3b5715c9658a5778df3668ea711",
-      "record_id": "e66f1ba5563497517af4f3cc4e9e99bdebb8ea65ec90acfe7c93fce81a8223dc"
+      "content_hash": "f5e4263af46f0d389632a54d01392cfc62e66dd9cdb452d60d178f010951ded7",
+      "record_id": "eb0825783a14d991ee2c70d14e849267b9da7e891b188eafba9dc684f834b488"
     },
     "meta": {
-      "correlation_id": "3eebf257651d42c48033625095d4a3cb",
+      "correlation_id": "3de9c04679b54905b67e8b162c32946b",
       "source_status": "ok"
     }
   },
@@ -1213,7 +1252,7 @@
       "city_slug": "fuerth",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:26.888307Z",
+      "retrieved_at": "2026-12-01T11:11:46.271588Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1226,16 +1265,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 49,
-        "other_debtor_insolvencies": 136,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1423,
+        "deregistrations": 1218,
+        "balance": 205,
+        "year": 2025
       },
-      "content_hash": "f63831be7a1909e71f5bb53fd7417534673d57c0f08a233f2648a08c8e88c4c2",
-      "record_id": "f6957d21898580b2fd17b2c620a9b84a5d47261e22c27229dea3f6c8cf074a88"
+      "content_hash": "c665ffb50f391fcc382265be103a74dee1ed6855bd2d8f79022f991021b9c66b",
+      "record_id": "80f582504dc3007bc713c57bd2cb23eb4edd4d2fe0bdd356e1e26e3c60ca0b5d"
     },
     "meta": {
-      "correlation_id": "10d4f15bc4c54334a0f2162ce4ac01da",
+      "correlation_id": "8f86ea8bc5ac4354b3f39e21b62a8cb5",
       "source_status": "ok"
     }
   },
@@ -1244,7 +1284,7 @@
       "city_slug": "gelsenkirchen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:27.188455Z",
+      "retrieved_at": "2026-12-01T11:11:48.003753Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1257,16 +1297,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 99,
-        "other_debtor_insolvencies": 517,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1963,
+        "deregistrations": 1725,
+        "balance": 238,
+        "year": 2025
       },
-      "content_hash": "565d33f3142bdc4df74e17c1402c3534f6bebc41471768d2a9801e2acadff104",
-      "record_id": "78b64ef8b382ccfb651fd5151e5a8c8f8d35207f2da1ce39785bb97a21cda37c"
+      "content_hash": "4bb61320457113bc03735a09a0e40910eee5cf3a9855f7b52d67afdbdb9b3658",
+      "record_id": "8404464295d6d94cc20304a3b224bfa4939a1a01a6fb3437ec124a1d90e3909b"
     },
     "meta": {
-      "correlation_id": "d6058e4070f5464d80920ba034ff2f6b",
+      "correlation_id": "8b0067917a8f44a3a2a24c787f6cd3f1",
       "source_status": "ok"
     }
   },
@@ -1275,7 +1316,7 @@
       "city_slug": "goettingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:27.407641Z",
+      "retrieved_at": "2026-12-01T11:11:48.128190Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1288,16 +1329,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 59,
-        "other_debtor_insolvencies": 502,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2308,
+        "deregistrations": 1770,
+        "balance": 538,
+        "year": 2025
       },
-      "content_hash": "45c2b7bee61e5782721de4d7c0259e7667b9f621af3c52279e6465123c02daa8",
-      "record_id": "817c8e7701c1761062ffd0cbc47af1b9b86206c4e8d7bc5173b47e0db3b35a74"
+      "content_hash": "158f5d8eb88ceaa9bdaab6980520bc6699eb778e1887c5ca859541c87961fb7c",
+      "record_id": "fddac8e8ea2ff1d718acb62e51c0d44477db91609751285b7c4f4ad1df66c49e"
     },
     "meta": {
-      "correlation_id": "f57de2814f0b4faa8e265b802b1570ba",
+      "correlation_id": "741421f4f2d84225b3a4f8a2a5e3097c",
       "source_status": "ok"
     }
   },
@@ -1306,7 +1348,7 @@
       "city_slug": "guetersloh",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:27.814381Z",
+      "retrieved_at": "2026-12-01T11:11:48.323888Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1319,16 +1361,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 92,
-        "other_debtor_insolvencies": 246,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3130,
+        "deregistrations": 2593,
+        "balance": 537,
+        "year": 2025
       },
-      "content_hash": "f44a61171ee0d6cbad6885d8c46f5a8c6318b149abb5250ad3a7b790676548dc",
-      "record_id": "b17a12ffaaf4e9fd94f69b66b1aa3e4ba898f7f840e4a112df8ea0d303edbab8"
+      "content_hash": "61e8cebed83b9375abfc4e48811a86a39c2f23e4ff3e0aa090fd824f44cbc613",
+      "record_id": "ed282f6f3dab61f94792a0ac58451bd65b16f7e5fec6a63e522b61746b3a0f65"
     },
     "meta": {
-      "correlation_id": "a4af89bce4a940bca7747742c3570e4b",
+      "correlation_id": "73ed18196ae34251bf36775a248197de",
       "source_status": "ok"
     }
   },
@@ -1337,7 +1380,7 @@
       "city_slug": "hagen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:28.219981Z",
+      "retrieved_at": "2026-12-01T11:11:48.532569Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1350,16 +1393,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 64,
-        "other_debtor_insolvencies": 291,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1508,
+        "deregistrations": 1342,
+        "balance": 166,
+        "year": 2025
       },
-      "content_hash": "fabecf5b6964c211e0aa7e321e4281f0f03bfd174ae0f18842622f8fcc5680a4",
-      "record_id": "748ec4d5d48985e952cee76ca1066030789850d4ca8c7053cd01f5ce720f07b2"
+      "content_hash": "5ade293686b64c449b5d346c207eee417ef6a653bc28a027f8f49a9e67e942da",
+      "record_id": "b28b69298cfebddc14b3f384c0bbb625e766f07f73f122139b4ea84cee6a8567"
     },
     "meta": {
-      "correlation_id": "6010ccd0d6124d7ba9ca9649dd6fc35a",
+      "correlation_id": "da51850d865143be8a39611a1ae93ca2",
       "source_status": "ok"
     }
   },
@@ -1368,7 +1412,7 @@
       "city_slug": "halle-saale",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:28.632004Z",
+      "retrieved_at": "2026-12-01T11:11:48.744262Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1381,16 +1425,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 38,
-        "other_debtor_insolvencies": 408,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1508,
+        "deregistrations": 1287,
+        "balance": 221,
+        "year": 2025
       },
-      "content_hash": "7a74a7bfff276dc1cb41d1c9bbbd7cb59bf0440e12144f58eade0afb7ca6f5b2",
-      "record_id": "1804b2d0b81d431a043a104d3a3e5d1ff29c22e8956c37e57238252536a8c653"
+      "content_hash": "1aac9e77f003e7bc279ad3a736a7fe2c71438c49f9a5fac587945c99c53c9428",
+      "record_id": "0335c2106e13f9d43b3acf486394a739d148dc8a5e5a6fd06aa9eda54c57b111"
     },
     "meta": {
-      "correlation_id": "4e1507c784cf47ae8d01ca06f4c70dbf",
+      "correlation_id": "07e8e0bcc14a4511a8b782b28103dfb0",
       "source_status": "ok"
     }
   },
@@ -1399,7 +1444,7 @@
       "city_slug": "hamm",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:31.676704Z",
+      "retrieved_at": "2026-12-01T11:11:48.937591Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1412,16 +1457,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 48,
-        "other_debtor_insolvencies": 262,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1428,
+        "deregistrations": 1182,
+        "balance": 246,
+        "year": 2025
       },
-      "content_hash": "1c5452bfd26210135114b3465ff4f8496c4edb68bd8d8e664312b6d3dfe5defc",
-      "record_id": "9cb315f85edc510af88fac0c683da48c6be9b8a645bda3683ae13ec8c16390e2"
+      "content_hash": "3e8327876593d8d2488fe34f8a734abae6b66f9742a4cd91222be294b0f3a1e6",
+      "record_id": "d2d2d26e592607e41079b1f0c3ad886c932ab0b74c3469193513d66dd7d50252"
     },
     "meta": {
-      "correlation_id": "ede84690d712482e842c7a9871d55a57",
+      "correlation_id": "d7e17741b5ac42a2ac650bd335274313",
       "source_status": "ok"
     }
   },
@@ -1430,7 +1476,7 @@
       "city_slug": "hanau",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:32.034499Z",
+      "retrieved_at": "2026-12-01T11:11:49.208585Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1443,16 +1489,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 91,
-        "other_debtor_insolvencies": 417,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4622,
+        "deregistrations": 3805,
+        "balance": 817,
+        "year": 2025
       },
-      "content_hash": "8be118a6e16ace3fa2aa48677668f46a752dab2f735e4f47a0d04e9d9872e57f",
-      "record_id": "5d240d3445dbee53cee7e6713f4fdef537205bb628dd3dcea9d151a2ae97602b"
+      "content_hash": "04069092303057f1db68a9fa47649cd8a3742070ed88c2379bc399f3cd8d8ac4",
+      "record_id": "361c8e1b405eadb08a340060186094ce8fea05c7d64e687e07b42726d805379b"
     },
     "meta": {
-      "correlation_id": "f733d7e97840457691569f2e7df08d33",
+      "correlation_id": "063a7e230f614b1f863e8aca53e28bec",
       "source_status": "ok"
     }
   },
@@ -1461,7 +1508,7 @@
       "city_slug": "heidelberg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:32.389188Z",
+      "retrieved_at": "2026-12-01T11:11:49.334343Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1474,16 +1521,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 48,
-        "other_debtor_insolvencies": 179,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1309,
+        "deregistrations": 1063,
+        "balance": 246,
+        "year": 2025
       },
-      "content_hash": "9edf0b3c665138dcdd89976071e89aa481f8eef4e13ca99fc1805bed0157bf9b",
-      "record_id": "4d0bd8de0239eaebed8e19122d6feb49bc02d49962e5b4ea84c2476d0db371a9"
+      "content_hash": "269157f0d6653d6ab2bc50b9bc11addbd5f76fa1dd7a3abd49c302d02df56299",
+      "record_id": "8fa9972abddb0ea361898c070db71c5bcb27bdd28943b747a18f16d46eb636dd"
     },
     "meta": {
-      "correlation_id": "075cd6b90f934f08adffec262f60d890",
+      "correlation_id": "e9328eaddd6346c0a408481b1c615c8b",
       "source_status": "ok"
     }
   },
@@ -1492,7 +1540,7 @@
       "city_slug": "heilbronn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:32.908950Z",
+      "retrieved_at": "2026-12-01T11:11:54.849983Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1505,16 +1553,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 48,
-        "other_debtor_insolvencies": 223,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1420,
+        "deregistrations": 1076,
+        "balance": 344,
+        "year": 2025
       },
-      "content_hash": "13e8db2b663a891ec8f9122e5d536285becad63c147299a944be135d9d6f4cef",
-      "record_id": "745cb69757bca20eb1824f1f2d9bd455d6b87e5b7e7ba452030af4685cdd1d6e"
+      "content_hash": "6891148f3e506bf3dd5a7f67c1ae7cb96bf9903e268dbec7f10c138b41a0a3a8",
+      "record_id": "86c3acf8742fde3429d6ff8d2cb59db3cd998c19c08d37a5b40fb85f6a4b65d0"
     },
     "meta": {
-      "correlation_id": "c4747a0ecc7b4ad5a6f74cc2b9780274",
+      "correlation_id": "e454bd1a1a5747b489a381dad43428ab",
       "source_status": "ok"
     }
   },
@@ -1523,7 +1572,7 @@
       "city_slug": "herne",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:33.431431Z",
+      "retrieved_at": "2026-12-01T11:11:55.003327Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1536,16 +1585,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 49,
-        "other_debtor_insolvencies": 528,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1320,
+        "deregistrations": 1101,
+        "balance": 219,
+        "year": 2025
       },
-      "content_hash": "f53a95e5d29963259f6023a74454d2c4c3ae71a5afff6f82949985f8276bd50d",
-      "record_id": "173f879b240b762a2e40614a91941e8ea67cc9526d944e9610dfb4c463f9f495"
+      "content_hash": "edbc616b339954e8348e457e7e11901b049ded507872a61fed0f77700e940187",
+      "record_id": "5137063e20e30409426de8ab85b14964b1e798ee248fa438246bd2303d74a38b"
     },
     "meta": {
-      "correlation_id": "486c6fedfa664aafbe2a751c73e45229",
+      "correlation_id": "e770ca9d69f940db87a79dc0228315bd",
       "source_status": "ok"
     }
   },
@@ -1554,7 +1604,7 @@
       "city_slug": "hildesheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:33.642287Z",
+      "retrieved_at": "2026-12-01T11:11:55.197053Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1567,16 +1617,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 61,
-        "other_debtor_insolvencies": 493,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2424,
+        "deregistrations": 1949,
+        "balance": 475,
+        "year": 2025
       },
-      "content_hash": "8ecde1fe3231a347792f849c68aac77645f1374ef89cc753d0f899dfd1cd6378",
-      "record_id": "5633cbe2e22d0cd0c68d5051478d3bcb1eda5a9c7b9323d65c45abdeaa36483d"
+      "content_hash": "2a6ebe7670f1a8ff6f7782426db57ae583c3d8a633422621a4aaa4d8ca82b400",
+      "record_id": "d02b49c9dc6fdde3fffc423ab1662691255611a4c6631d1fff61012003ed4811"
     },
     "meta": {
-      "correlation_id": "5ea79a4952fb42e2b12377436fbd1db5",
+      "correlation_id": "1bb1a3f483334010990dac5d6e06d17c",
       "source_status": "ok"
     }
   },
@@ -1585,7 +1636,7 @@
       "city_slug": "ingolstadt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:33.970945Z",
+      "retrieved_at": "2026-12-01T11:11:55.390623Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1598,16 +1649,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 47,
-        "other_debtor_insolvencies": 157,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1368,
+        "deregistrations": 990,
+        "balance": 378,
+        "year": 2025
       },
-      "content_hash": "6d33e637e897def5271ad38af3acfa96299c327568a151358d94ab2d629f8f4b",
-      "record_id": "92186dadeb99e5fa36f1aa1fb93f8f4a885457a9c718c05b1887dbb409916ea9"
+      "content_hash": "125999ea65f710ba61869ea7611052ee949d113569592406852ccc371be6a3fb",
+      "record_id": "d295b4e20f231464afa1ba12c7ed3ac2b499a28768cd15795b9182f3dda167e6"
     },
     "meta": {
-      "correlation_id": "ba61320751d346d69d8810ab2a18200d",
+      "correlation_id": "966684947ad94777b5c936c9d4a5f827",
       "source_status": "ok"
     }
   },
@@ -1616,7 +1668,7 @@
       "city_slug": "jena",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:34.385961Z",
+      "retrieved_at": "2026-12-01T11:11:55.608926Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1629,16 +1681,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 10,
-        "other_debtor_insolvencies": 67,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 670,
+        "deregistrations": 669,
+        "balance": 1,
+        "year": 2025
       },
-      "content_hash": "49d00eda736fda0ccba01837fa23da2d7ef42956244aed46b2f060a619a7e2d3",
-      "record_id": "bba7ef85ba1335e38fd5a81c22b8dcc9028213c006235702ac153d54cef09f33"
+      "content_hash": "9b7cae2aeb597b0767a1a1d376ed93ef05986c73cc964f26f20e9abf07c8ef59",
+      "record_id": "3a0cd2c28c03d8b354cd493dc66dc470a3e7c963141c68899a519c16ef79a653"
     },
     "meta": {
-      "correlation_id": "b3b1339ff5e642f79ef808033c22904d",
+      "correlation_id": "9c0ad1dbbe704ec1be11a4dd248c095b",
       "source_status": "ok"
     }
   },
@@ -1647,7 +1700,7 @@
       "city_slug": "kaiserslautern",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:34.783937Z",
+      "retrieved_at": "2026-12-01T11:11:55.795256Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1660,16 +1713,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 21,
-        "other_debtor_insolvencies": 168,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 915,
+        "deregistrations": 699,
+        "balance": 216,
+        "year": 2025
       },
-      "content_hash": "839a97370c70d613c94c472ba81ad46a9b413e844b5bfdc59ff847f28419662f",
-      "record_id": "6f012a3c10cccef8f60f99c39aba3aa70697deb49aacd8a69c39e4ba6788d528"
+      "content_hash": "d6f41f48907cb87b0a65b4fffab476a8f0cf319d22cb99e80b83fdd309044ab1",
+      "record_id": "c752b783e651ddb829a20795ca2e57f90d3ae5b0a44ff7b99878f11f6fa6509a"
     },
     "meta": {
-      "correlation_id": "ff8909f621bc4b5cb08ee03a2c3291ea",
+      "correlation_id": "9906c0dbb6be487ca2e5836089fc795e",
       "source_status": "ok"
     }
   },
@@ -1678,7 +1732,7 @@
       "city_slug": "karlsruhe",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:35.384147Z",
+      "retrieved_at": "2026-12-01T11:11:56.009235Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1691,16 +1745,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 96,
-        "other_debtor_insolvencies": 353,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2612,
+        "deregistrations": 2009,
+        "balance": 603,
+        "year": 2025
       },
-      "content_hash": "d3924d98f39a90b0dda593721d877f81588cb9b941add0283053040c182f85bd",
-      "record_id": "de42035ccbc8d415e6c6ac70dd0fbc37b1e861ec2cb4a1f340052e84f3706f07"
+      "content_hash": "61d8757e16760373d1f7d850be857595376540231fae6e633c1ab0382ae56069",
+      "record_id": "0c61a33f466bc30144a587db0a3edd9bbd618603b59325ceaf615e3a3a988731"
     },
     "meta": {
-      "correlation_id": "4867323043b3475883e90be9375f6247",
+      "correlation_id": "a46bd2a57ef44d369273eaabd1822eb7",
       "source_status": "ok"
     }
   },
@@ -1709,7 +1764,7 @@
       "city_slug": "kassel",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:35.678699Z",
+      "retrieved_at": "2026-12-01T11:11:56.200635Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1722,16 +1777,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 43,
-        "other_debtor_insolvencies": 362,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2062,
+        "deregistrations": 1572,
+        "balance": 490,
+        "year": 2025
       },
-      "content_hash": "5714f5c2a8b17bc3e923689978fd91adb4dd3135e0f7b9ea7c8f70774dc76671",
-      "record_id": "89d4bde9448f85c7ae49c5a4685ab9cf4b5073759002b0394f74303179bbc4f5"
+      "content_hash": "3cd5b8ea87bb89efe822c68d03501298e23d25f6862dce387f1d95aedb00b457",
+      "record_id": "adb3b7b89682947fd46481f45d21aed6378d03c2111eb54c94434a3b840c6868"
     },
     "meta": {
-      "correlation_id": "de4ee3ae99a940049068771e975636b2",
+      "correlation_id": "71067c71de2f43a8bda53fb4cf84290e",
       "source_status": "ok"
     }
   },
@@ -1740,7 +1796,7 @@
       "city_slug": "koblenz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:36.051098Z",
+      "retrieved_at": "2026-12-01T11:11:56.399496Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1753,16 +1809,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 25,
-        "other_debtor_insolvencies": 121,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1341,
+        "deregistrations": 1058,
+        "balance": 283,
+        "year": 2025
       },
-      "content_hash": "b3a41eeaaad768b9abdc508141a3f8b44d290f78d494c0ea5b85a1b37c0de25b",
-      "record_id": "132a45fe8a39eadf26af3ecbbea58dfb3b7e6de54dcd76372d915baa7ea6352f"
+      "content_hash": "2fafb55c7fdd3e81c60c268da9ee95161d526d78951bb82e2918d8aa55dbf15d",
+      "record_id": "00ce2baee46c4b5e1aab34a9f985741a162efaa6522deb7855ce7c776e1e5ca8"
     },
     "meta": {
-      "correlation_id": "474aefed4ddf446f8a4279e164659e99",
+      "correlation_id": "39d2cd0ee4b047ba95de8222b59a843e",
       "source_status": "ok"
     }
   },
@@ -1771,7 +1828,7 @@
       "city_slug": "krefeld",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:36.804394Z",
+      "retrieved_at": "2026-12-01T11:11:58.240830Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1784,16 +1841,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 85,
-        "other_debtor_insolvencies": 331,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2569,
+        "deregistrations": 1929,
+        "balance": 640,
+        "year": 2025
       },
-      "content_hash": "327cb2cb0fbf56e1b36601dd35b01474e77834b720a6316ba253a0234c6c7b57",
-      "record_id": "8ba6d21cd8bba3a2d75031affb5a2ca4a044ad5f7316d98c477a03884c310ebc"
+      "content_hash": "bd0331f27363923897cda7be734a8688dfa4f1afa62671a806fe02b65009e70e",
+      "record_id": "e0134922c3317fed56da3bf847d39d648ff29cb43ef58fbd4739ee5c15ac7ceb"
     },
     "meta": {
-      "correlation_id": "a09db3bd794a4dcfa97a5e419eed6d92",
+      "correlation_id": "a05fc6e0b0504e738e07942cd02f899f",
       "source_status": "ok"
     }
   },
@@ -1802,7 +1860,7 @@
       "city_slug": "leverkusen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:37.463491Z",
+      "retrieved_at": "2026-12-01T11:11:58.368887Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1815,16 +1873,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 61,
-        "other_debtor_insolvencies": 290,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2418,
+        "deregistrations": 2281,
+        "balance": 137,
+        "year": 2025
       },
-      "content_hash": "56e1b30c96c60d0189fb0754d00ab69e0e44825344b1e0a10b64370bc96ece1b",
-      "record_id": "dde99ebb550f2d200b7cf85840606838481430d92a33bd5e1c15727d78bc7cee"
+      "content_hash": "bf1ea3380dc9b43e077e97777f8ec8cbbcfbb83c1b9f2de7032958d923beccae",
+      "record_id": "56df137a896b0251d1707c755dc819322cf140369f9eb203bccd788039068507"
     },
     "meta": {
-      "correlation_id": "9a6617b1ede2409895bdd0ec6377fff2",
+      "correlation_id": "267dbf2082de44b9b93dc6e2eaa1f83b",
       "source_status": "ok"
     }
   },
@@ -1833,7 +1892,7 @@
       "city_slug": "ludwigshafen-am-rhein",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:37.954760Z",
+      "retrieved_at": "2026-12-01T11:11:58.476762Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1846,16 +1905,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 38,
-        "other_debtor_insolvencies": 323,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1469,
+        "deregistrations": 1432,
+        "balance": 37,
+        "year": 2025
       },
-      "content_hash": "11457a9449638ea4fba20ef0e7a1ba26f02f8e1f92b8f1c382c18c2f8f8cd1aa",
-      "record_id": "8af0c9fdf42c2ae717377bbb2f052e9460e73e2d2e5cc655d697a5269a3a55ed"
+      "content_hash": "42c76465ec5720acea3dd080cc1feccc4d6a888fc829f4264607258c6d7813bb",
+      "record_id": "4ef7fdade651ed616a126edf30259048915ed7f1ab62a1cd87daaede3eab7919"
     },
     "meta": {
-      "correlation_id": "5775238ebc2d410e9f4b08ac6cbba6e6",
+      "correlation_id": "15a8b493b93f4bbda9b8515ad8a4f182",
       "source_status": "ok"
     }
   },
@@ -1864,7 +1924,7 @@
       "city_slug": "luebeck",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:38.933856Z",
+      "retrieved_at": "2026-12-01T11:11:58.609978Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1877,16 +1937,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 46,
-        "other_debtor_insolvencies": 403,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1971,
+        "deregistrations": 1752,
+        "balance": 219,
+        "year": 2025
       },
-      "content_hash": "438379ec2d33436c4d8296d718776d74bd1c6000d232bb677df45910b5c554e2",
-      "record_id": "415cce1de56b049aeb7e50d5170e1c71e2ec2dbcafeaff9729d22120456b436c"
+      "content_hash": "b2804fdd04997e6e2190b3151749a83538ecdcdfc04f1785b8fb28c4ad6f46e3",
+      "record_id": "a233e2bec8035adddfafb320f17c78039ca4aa50fe2db811f0d45f4c6ae670e9"
     },
     "meta": {
-      "correlation_id": "3f425b3f1ebd4568bd7acb01f0c67469",
+      "correlation_id": "9ef47e8de5244b5d8324d62d3efa0513",
       "source_status": "ok"
     }
   },
@@ -1895,7 +1956,7 @@
       "city_slug": "mannheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:40.033854Z",
+      "retrieved_at": "2026-12-01T11:11:58.841910Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1908,16 +1969,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 175,
-        "other_debtor_insolvencies": 744,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2991,
+        "deregistrations": 2305,
+        "balance": 686,
+        "year": 2025
       },
-      "content_hash": "7aa3db7542e3dee2ff05eac0252819e3b4690b1c26d92f361759d2a12850decc",
-      "record_id": "7886cd9928a7bb8098ece2e2428b6272e3f1e84af9aa090820b4efe1dc48ba82"
+      "content_hash": "01b4a3b7adcf887411cd0b8670d99084726e7d43ee2479630ce86da2f020e115",
+      "record_id": "809e5269d2403beacd9b9d28b64d8143444d45971ab2c1faf60446938a0e15f1"
     },
     "meta": {
-      "correlation_id": "cfd8b993db2144dab1e76ecd69e31931",
+      "correlation_id": "07b0438d6644435bbb01981fb9f89f28",
       "source_status": "ok"
     }
   },
@@ -1926,7 +1988,7 @@
       "city_slug": "moenchengladbach",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:40.870834Z",
+      "retrieved_at": "2026-12-01T11:11:58.963829Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1939,16 +2001,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 113,
-        "other_debtor_insolvencies": 517,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2872,
+        "deregistrations": 2350,
+        "balance": 522,
+        "year": 2025
       },
-      "content_hash": "692529bebaa5ba7d71390900b2d0b29aba2f58bc691b0dda6cdc47a482a47d57",
-      "record_id": "ed25659c28d8de6a4d6f101cbbc8a2e86ee98bfbcaaf24551a6a0365feb260f0"
+      "content_hash": "7667090e9f41c75b2758bb8a2e9bbca69201446fce46f1d3522ccbc3721da6ff",
+      "record_id": "f5a6232c8be03b6c94f08b18b42c305d385425620e90f54b670dfe4db5563755"
     },
     "meta": {
-      "correlation_id": "b67d31003f154602bcb5ab96c402cef9",
+      "correlation_id": "898bf916d41444d3995b86c23154af1e",
       "source_status": "ok"
     }
   },
@@ -1957,7 +2020,7 @@
       "city_slug": "moers",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:41.020472Z",
+      "retrieved_at": "2026-12-01T11:11:59.191862Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1970,16 +2033,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 107,
-        "other_debtor_insolvencies": 487,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 3853,
+        "deregistrations": 3252,
+        "balance": 601,
+        "year": 2025
       },
-      "content_hash": "44f6d8c337c91811b5ad5484a067354988b69bd14b8f7ebf72003bc00a125d1d",
-      "record_id": "cad2faecf521178fa9da43868e2bf6e8e057eb8be8f86255faa4e06f4d47264e"
+      "content_hash": "5430b51bca4f48629f28894afa96814d01418b711ea9a67a1cce92134f1ea726",
+      "record_id": "b70cdc6e32bafb9fac4d8b4f0b9ed57f12d2c56d13913e958c4785b03d16f9ef"
     },
     "meta": {
-      "correlation_id": "0e7b716f9e6b4aeba1434ccb11567093",
+      "correlation_id": "bffe0533b02e45f8a6fb56eb83c8a0db",
       "source_status": "ok"
     }
   },
@@ -1988,7 +2052,7 @@
       "city_slug": "muelheim-an-der-ruhr",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:41.868526Z",
+      "retrieved_at": "2026-12-01T11:11:59.383124Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2001,16 +2065,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 43,
-        "other_debtor_insolvencies": 120,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1391,
+        "deregistrations": 1219,
+        "balance": 172,
+        "year": 2025
       },
-      "content_hash": "6e86a6c3df907871861c26d42c54504d3e4ed81a41723160f3eaf2ad83b4d517",
-      "record_id": "538afc9a7b120f50feda273de5bab30a1b576b2783597f010a1c34176d11869d"
+      "content_hash": "5483161663a36d7ae20cb04b1cf26708a4e06ca689ed0235959165287a1cbdf6",
+      "record_id": "0292421a32e7f40048c64d018bd076f3f0e72817d95832ccabac3640f6940444"
     },
     "meta": {
-      "correlation_id": "fcc9580a0267449a8e9672a229b59977",
+      "correlation_id": "658decbba53849ac9df40c3d0c436c83",
       "source_status": "ok"
     }
   },
@@ -2019,7 +2084,7 @@
       "city_slug": "neuss",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:45.457039Z",
+      "retrieved_at": "2026-12-01T11:12:00.222882Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2032,16 +2097,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 111,
-        "other_debtor_insolvencies": 383,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4747,
+        "deregistrations": 3855,
+        "balance": 892,
+        "year": 2025
       },
-      "content_hash": "04bb12310639a96daf8d65cfb67fdcaca63d19826a7a5830aa5baf6fd5d23389",
-      "record_id": "f88cc12a7ba04735250f5c1ebd80384d1e0e261899f96dd25e0eae9234995368"
+      "content_hash": "ea7efc99a619c249e4455667196e0d427f95a1c3318a6a6f4a38b4a521f3dd48",
+      "record_id": "bf8c130ce0dce12d9ea633c2800e32c2b32b33a51f78c045cc7ef762522ee0c4"
     },
     "meta": {
-      "correlation_id": "23f42c2bc77c4b62bb5bbd32cd44e90a",
+      "correlation_id": "8dc8e3cdc9164850a9fc94a05a2f9aea",
       "source_status": "ok"
     }
   },
@@ -2050,7 +2116,7 @@
       "city_slug": "oberhausen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:45.900937Z",
+      "retrieved_at": "2026-12-01T11:12:00.409303Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2063,16 +2129,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 53,
-        "other_debtor_insolvencies": 245,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1967,
+        "deregistrations": 1564,
+        "balance": 403,
+        "year": 2025
       },
-      "content_hash": "d9ea5e2b51274da0e04f97ef0fda8332555e8c01cad98b83a079c6d7d1177d42",
-      "record_id": "2e384722aafa1b3afd0b247c72f3a90157fbd6b9d56b81d0f2a3ff480940cb71"
+      "content_hash": "30d4f4cd96e5971a8a10058cf63485cae5576a24619e26c93acc95c6bc904c76",
+      "record_id": "f660293ee5500dff65dc9245dc00cf754f29f67ca9a37d798eb5b805776d49ae"
     },
     "meta": {
-      "correlation_id": "13e4ce651c664bad98b7dca2e15cf2f4",
+      "correlation_id": "c21859f2496d43d9b134d523479f8076",
       "source_status": "ok"
     }
   },
@@ -2081,7 +2148,7 @@
       "city_slug": "offenbach-am-main",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:46.155593Z",
+      "retrieved_at": "2026-12-01T11:12:00.514412Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2094,16 +2161,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 62,
-        "other_debtor_insolvencies": 345,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1913,
+        "deregistrations": 1636,
+        "balance": 277,
+        "year": 2025
       },
-      "content_hash": "b4d4631c163b06441718fff9361eb19ac78ff1ff6cc191d72fb73a7c0a9756e6",
-      "record_id": "18d7d6545db5cb781bb49b7549e748d8bc86e0425c44da7d6571dc6eae42e05c"
+      "content_hash": "361cfd722f52b10496acd4c4a8603a8e8d8b4a3356dc0ca48f62c64f57c4876a",
+      "record_id": "b545a77428bdd7cf03713bb2b24e99c9e02ec22058bf3af3797c174cb3b8a4f9"
     },
     "meta": {
-      "correlation_id": "fdd502fc1fa14ac191aa0ca24a044e3c",
+      "correlation_id": "7d57238b70ae4ec9a0acda99f954c35c",
       "source_status": "ok"
     }
   },
@@ -2112,7 +2180,7 @@
       "city_slug": "oldenburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:46.439670Z",
+      "retrieved_at": "2026-12-01T11:12:00.716891Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2125,16 +2193,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 38,
-        "other_debtor_insolvencies": 341,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1651,
+        "deregistrations": 1347,
+        "balance": 304,
+        "year": 2025
       },
-      "content_hash": "54cc836c1f711109272e36cd5fa8498dab7bf6a3995c2050a7b8c92e066e620b",
-      "record_id": "8b5591b34509f07741d8937351c2b6539855bd17da0bd844f71af8f9de1b7afa"
+      "content_hash": "76d25e0357510b018c66d0fad05adcf03ef334b40dc07ebc6a05f0adb054a5b8",
+      "record_id": "d35c9d45d4d7ad4c3a3ae737ad01a68ee39bfbc7ccc69fec1b894cc1eeeeffe8"
     },
     "meta": {
-      "correlation_id": "ea1ff0134ca94c3b9cabc76ed3a6ea5c",
+      "correlation_id": "46ca93a04cb54be2a1bddb550018e20e",
       "source_status": "ok"
     }
   },
@@ -2143,7 +2212,7 @@
       "city_slug": "osnabrueck",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:46.652692Z",
+      "retrieved_at": "2026-12-01T11:12:00.955435Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2156,16 +2225,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 73,
-        "other_debtor_insolvencies": 376,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1536,
+        "deregistrations": 1186,
+        "balance": 350,
+        "year": 2025
       },
-      "content_hash": "b5027020a3015ab1cc57f24518448f5214812f5aec15305a955464799b33e551",
-      "record_id": "dd7de87d0c26128522bf85fade703bdcd48776d42ee696e4e7d06d8680441468"
+      "content_hash": "fffd4975d592782e96af92cf39bd9845aea995f1a245453f2bbdc94ab53b3a4a",
+      "record_id": "143a79528a1a8500b22afe7d2fd38819a2716caf54fa432247a176f7df9b34f2"
     },
     "meta": {
-      "correlation_id": "e7591eb375104e4c86c110a92b45ac9d",
+      "correlation_id": "45cc082f9a23464c8679f13cfed2d0cf",
       "source_status": "ok"
     }
   },
@@ -2174,7 +2244,7 @@
       "city_slug": "paderborn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:47.238194Z",
+      "retrieved_at": "2026-12-01T11:12:01.126934Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2187,16 +2257,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 81,
-        "other_debtor_insolvencies": 235,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2872,
+        "deregistrations": 2247,
+        "balance": 625,
+        "year": 2025
       },
-      "content_hash": "abe56f284b34c761b5eafa2f31cb0e1f2fd058c1e148f33cee8ffbf5a58636d2",
-      "record_id": "be6afca80aa1bfd6d9f7358ab1c794846efce68542dad564f89493a669bf12cf"
+      "content_hash": "c4d5d7cc215b4cf7ee3b0ee287e740951c7493b503de1effb0ac0c95b6066ed0",
+      "record_id": "1175d57aa2a9e02d51e51f0682591630a003d74372f434f1fe866cfd5ad24da4"
     },
     "meta": {
-      "correlation_id": "f8b9a2a2ef88460ca59bb3022cf31fce",
+      "correlation_id": "7d9057a05c4c459bb4294bacc32b227b",
       "source_status": "ok"
     }
   },
@@ -2205,7 +2276,7 @@
       "city_slug": "pforzheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:47.930303Z",
+      "retrieved_at": "2026-12-01T11:12:01.349438Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2218,16 +2289,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 33,
-        "other_debtor_insolvencies": 195,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1356,
+        "deregistrations": 1135,
+        "balance": 221,
+        "year": 2025
       },
-      "content_hash": "d8b7d40ff640cd8d118a9f66792fb27653314139c2dacfb997d6b74052a1bd1f",
-      "record_id": "5871d55fe782c61e43b19ad454325aae5860480139360aef54d78000d8a66a1e"
+      "content_hash": "facea151c9360670665813b8fdda8a0a123d6a140ca190cbf87f9203bc594a4b",
+      "record_id": "f566aeca36ccfc99df1c6453aa304bc284a5973fef92e0a90b475f998fb382c0"
     },
     "meta": {
-      "correlation_id": "8c8dc0fbd0794de79d058d19d366a126",
+      "correlation_id": "e5127973c43549a98d4e11a4e045b5ee",
       "source_status": "ok"
     }
   },
@@ -2236,7 +2308,7 @@
       "city_slug": "recklinghausen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:48.402168Z",
+      "retrieved_at": "2026-12-01T11:12:01.530791Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2249,16 +2321,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 222,
-        "other_debtor_insolvencies": 860,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 4878,
+        "deregistrations": 3756,
+        "balance": 1122,
+        "year": 2025
       },
-      "content_hash": "daa8b3390211e931c606c991b5dab1fa34fd672769bdcf74f1e54cf8131b6458",
-      "record_id": "8d357a99521f35aa7dc7cc2cec1265ecd6e937b8a3afd8c26151da06ad11a0d5"
+      "content_hash": "d3b4b217a625e4f51975ab52e96fdbb46a1aec1b0057ceb3748b194f2062921d",
+      "record_id": "2c32e28eccbea88c79b3f69e72a2fe8530a1f1da095c3872beaf3599dd9bba15"
     },
     "meta": {
-      "correlation_id": "73492d1502e64696ae08c4d40a30f31d",
+      "correlation_id": "8e18d2eb0acb4c35b1b5ad1311864aff",
       "source_status": "ok"
     }
   },
@@ -2267,7 +2340,7 @@
       "city_slug": "regensburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:49.088950Z",
+      "retrieved_at": "2026-12-01T11:12:01.724060Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2280,16 +2353,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 36,
-        "other_debtor_insolvencies": 132,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1594,
+        "deregistrations": 1007,
+        "balance": 587,
+        "year": 2025
       },
-      "content_hash": "150570d86daa00f18dd58db7cbc246d3f2df79a1322de58deb1a4fbb83847fc7",
-      "record_id": "35e981ec2db5605835e09098688dfe31e7fa893876a0ace9786eb6a2793d3c8f"
+      "content_hash": "837f1ac98defcd9065cee4a1b6d2de6f3a54e2d2b27debb602a9ee2569cafa4d",
+      "record_id": "c6a8ea7a475923e3033a769f827483fa7b73c020f91a02e7b2ed7b6e76e11fc7"
     },
     "meta": {
-      "correlation_id": "55f817853783469eb0ae2a2d5bace011",
+      "correlation_id": "1a170fd33c184883baae616bc862bbbe",
       "source_status": "ok"
     }
   },
@@ -2298,7 +2372,7 @@
       "city_slug": "remscheid",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:50.051177Z",
+      "retrieved_at": "2026-12-01T11:12:01.948357Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2311,16 +2385,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 30,
-        "other_debtor_insolvencies": 201,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1088,
+        "deregistrations": 915,
+        "balance": 173,
+        "year": 2025
       },
-      "content_hash": "85eccc9b8cbeeb8c3766d45a3bc1245a1651473b813df642289fb0f3d566e5a4",
-      "record_id": "7bed82aa2da90a8355947f82aed172b2755b88c0a740523d023e4776564f91b4"
+      "content_hash": "827ee19171bda1dad87ea67969678f0dddc1ad988104fc6ff1ec931c57d15868",
+      "record_id": "8f31c38e1011f2d5a67548836d1b156e9df87339f0b97c89bc92ea6cebc1e04e"
     },
     "meta": {
-      "correlation_id": "71b010010e2b4361bd57684f86208556",
+      "correlation_id": "7575cdf953f3493284e839d4a827444f",
       "source_status": "ok"
     }
   },
@@ -2329,7 +2404,7 @@
       "city_slug": "reutlingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:50.869662Z",
+      "retrieved_at": "2026-12-01T11:12:02.137085Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2342,16 +2417,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 44,
-        "other_debtor_insolvencies": 256,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2798,
+        "deregistrations": 2228,
+        "balance": 570,
+        "year": 2025
       },
-      "content_hash": "6652a248f6dea12ec3d40d1c363d9b7455499f92bb00bf7e51b5d280286aff88",
-      "record_id": "0b2f6a98a980db4549dad6a1c140be7fa855e9d9e17a191e15d1ea523da3d5be"
+      "content_hash": "738a6e9fe73a82f56959a7c1d575e76c8f7a5fccb12ffbde1a7368bc894df3ab",
+      "record_id": "143a8a6dbf8a35daa61e02b29fb9875943929de43c52fa9784b6d32d90b0fe4d"
     },
     "meta": {
-      "correlation_id": "f1a8108c5ab641dbb80e0484908a1d4f",
+      "correlation_id": "382a9e90986b40f8a6c102822edce62e",
       "source_status": "ok"
     }
   },
@@ -2360,7 +2436,7 @@
       "city_slug": "rostock",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:54.071577Z",
+      "retrieved_at": "2026-12-01T11:12:02.356918Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2373,47 +2449,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 38,
-        "other_debtor_insolvencies": 262,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1488,
+        "deregistrations": 1277,
+        "balance": 211,
+        "year": 2025
       },
-      "content_hash": "1818b7e1b2ad6bb035c5a16dd9e39c616838108a62c534dc66d64f8a0ace680a",
-      "record_id": "b23f4172e5e60473fcd3b7809bac1472acc3ab91d16b36f5577525bacb973c05"
+      "content_hash": "bddef8c60efb065481f10ad6bc76675f36a21c4c59734809f3dff932cc5a7173",
+      "record_id": "98366e6b10c445e30a9031af6c5673d95a8f1d42a918fd87f1c3fea306ac2500"
     },
     "meta": {
-      "correlation_id": "10d630bbfea64e94bc376fe31b7a673b",
-      "source_status": "ok"
-    }
-  },
-  {
-    "data": {
-      "city_slug": "salzgitter",
-      "geo": null,
-      "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:55.276616Z",
-      "source": "regionalstatistik",
-      "license_id": "dl_de_by_2_0",
-      "license_tier": "A",
-      "schema_version": 1,
-      "ags": "03102000",
-      "wikidata_qid": "Q3200",
-      "attribution": {
-        "text": "Statistische \u00c4mter des Bundes und der L\u00e4nder",
-        "license_url": "https://www.govdata.de/dl-de/by-2-0",
-        "modified": false
-      },
-      "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 25,
-        "other_debtor_insolvencies": 274,
-        "year": 2024
-      },
-      "content_hash": "b840ed2cc0200f1536ba9c802394f857c650286b62ca2654f0e14e689d304be7",
-      "record_id": "45b17c353a10b56667c20b9e6114712a7ba3b880c0932177db1338c468341554"
-    },
-    "meta": {
-      "correlation_id": "e159d8caff8945388c476f02e11215aa",
+      "correlation_id": "6113b2502e7945258b56bc3baac695d0",
       "source_status": "ok"
     }
   },
@@ -2422,7 +2468,7 @@
       "city_slug": "siegen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:55.725936Z",
+      "retrieved_at": "2026-12-01T11:12:14.479247Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2435,16 +2481,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 54,
-        "other_debtor_insolvencies": 274,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 2365,
+        "deregistrations": 1978,
+        "balance": 387,
+        "year": 2025
       },
-      "content_hash": "686c480e5908515c986bc887e4f47b40b53b97945aa3cf097226dd5e4a808252",
-      "record_id": "8ebb170c5f8cad2043fefaf7cadb4e3a8d7681bc59539251388c6f36c9615d24"
+      "content_hash": "51a50b7308584690903b80c11ecd51bc6a2d70bc0cef7a3b926943af6d8f6364",
+      "record_id": "0a4664692835b575e44e633979bc7bc1965ca1001d1dd0cfa594b5da898a0251"
     },
     "meta": {
-      "correlation_id": "aff90bd2e88049f0bbd84dcd08368699",
+      "correlation_id": "dc54da08ebb643b8a339e2bc20186a57",
       "source_status": "ok"
     }
   },
@@ -2453,7 +2500,7 @@
       "city_slug": "solingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:57.171699Z",
+      "retrieved_at": "2026-12-01T11:12:15.403946Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2466,16 +2513,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 51,
-        "other_debtor_insolvencies": 223,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1380,
+        "deregistrations": 1303,
+        "balance": 77,
+        "year": 2025
       },
-      "content_hash": "001ad08bd0255b037a837dc395a3f7a9795cdc2aaf3a79d3218bd5fbdb373c6c",
-      "record_id": "3c23d6d4f90fc119b228ae80dc49effcc32254e1666b72c752fb0062ddd1b449"
+      "content_hash": "3624bb50934bdeb0e06275d1cc1e8467b5756924ee94e7256caede1bee7e7173",
+      "record_id": "73b75893e584912450b69cf37e634929c758fc5bf39e6ff9ded29950978aebe7"
     },
     "meta": {
-      "correlation_id": "688ea86f804742f5b83ca891ee835d10",
+      "correlation_id": "215e9820b65d4a5b85f245dace997841",
       "source_status": "ok"
     }
   },
@@ -2484,7 +2532,7 @@
       "city_slug": "trier",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:57.416445Z",
+      "retrieved_at": "2026-12-01T11:12:21.041941Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2497,16 +2545,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 19,
-        "other_debtor_insolvencies": 123,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 968,
+        "deregistrations": 1270,
+        "balance": -302,
+        "year": 2025
       },
-      "content_hash": "c415c8d797414f4c428f5a9fe53c0372d54c6460f3ae254d4ead9cd7f959d743",
-      "record_id": "dd643c5e06cd287a6ac32cdc5694a7354096b731402a3a4dd771c24a8577ca84"
+      "content_hash": "ea01033fbbad8c7e2cd19baca0bea5521de7a0af9494ecc4eb8c2168761cd421",
+      "record_id": "6b7a958975922e999e5d48d084d75f4e1cbea70c28dfda71de9c4d5f1b2b5999"
     },
     "meta": {
-      "correlation_id": "7c1158f967c5457eb4f07e40065bb17e",
+      "correlation_id": "f0388d8893f04ea884fdf6d3db44b949",
       "source_status": "ok"
     }
   },
@@ -2515,7 +2564,7 @@
       "city_slug": "ulm",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:57.920864Z",
+      "retrieved_at": "2026-12-01T11:12:21.189718Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2528,16 +2577,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 32,
-        "other_debtor_insolvencies": 160,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1151,
+        "deregistrations": 934,
+        "balance": 217,
+        "year": 2025
       },
-      "content_hash": "fa40767bfab02c87b720a2691a2ed55ffe657fbc8fff9aa51f17d4f635a6f04f",
-      "record_id": "771ea1aa1c68bf984492068a4312b9f62392b9c06fd81c606870011977831c32"
+      "content_hash": "f7d8647e819e6fb25c4752f01aa62f258d44fa82f28cde93d475a354e75883d8",
+      "record_id": "5e351bd6d0d10722f18d74d150832f6fdabeb97809995eb082ac0033e8af2988"
     },
     "meta": {
-      "correlation_id": "e2fa497926424e058a7f94c27a83d883",
+      "correlation_id": "942a8b574e8e4d09b1e5c7789234cc83",
       "source_status": "ok"
     }
   },
@@ -2546,7 +2596,7 @@
       "city_slug": "wolfsburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:58.437192Z",
+      "retrieved_at": "2026-12-01T11:12:21.384481Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2559,16 +2609,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 22,
-        "other_debtor_insolvencies": 158,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1098,
+        "deregistrations": 807,
+        "balance": 291,
+        "year": 2025
       },
-      "content_hash": "a6e5b93bd5b2a9f21747d5d8363c9b5a32e565efbf8f3a18c1f1805b15f00d7d",
-      "record_id": "951bbef76834a115ee5ed236bc10e08d422fb618c54ccbbe59428c2c970ded3e"
+      "content_hash": "5a830645acabe77005918c2d8f90d48d8a3ab72fb4711b4f220847e46bcfe6bf",
+      "record_id": "69fc5380209392d8cb56f24471a0a048d7166d6784b455278ba18d20004ab880"
     },
     "meta": {
-      "correlation_id": "fa9cfcaa05fd4208b29f270911ed6900",
+      "correlation_id": "636c2df0329349f6a9e809150abbdce4",
       "source_status": "ok"
     }
   },
@@ -2577,7 +2628,7 @@
       "city_slug": "wuerzburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-11-28T14:06:58.623820Z",
+      "retrieved_at": "2026-12-01T11:12:21.495908Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2590,16 +2641,17 @@
         "modified": false
       },
       "payload": {
-        "kind": "insolvencies",
-        "corporate_insolvencies": 25,
-        "other_debtor_insolvencies": 86,
-        "year": 2024
+        "kind": "business_registrations",
+        "registrations": 1332,
+        "deregistrations": 1092,
+        "balance": 240,
+        "year": 2025
       },
-      "content_hash": "05b706327d5a5ea13c0daa6b699635657edfccc0a64483c76ec5e74b245eac81",
-      "record_id": "9e82fc37656b0b8bbf238998b1781299be8b7a9dbba56d22816cf47efdb7e422"
+      "content_hash": "d9f382e096d2d4181bf3ae85094ec39358f48d8e6bd9d06b97c40a8f8e9028f3",
+      "record_id": "db9e6774cdfbe333d0f23827b25d48483609e0e6032b2cb112ee5bf221daac3f"
     },
     "meta": {
-      "correlation_id": "b9b33cfabfb744b2b92b39266a8c7579",
+      "correlation_id": "aae4b381e99446d69b067cf4f1273e1c",
       "source_status": "ok"
     }
   }
