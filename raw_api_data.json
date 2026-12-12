@@ -4,7 +4,7 @@
       "city_slug": "berlin",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:05:33.665121Z",
+      "retrieved_at": "2026-12-12T09:13:13.508798Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -24,10 +24,10 @@
         "year": 2025
       },
       "content_hash": "7111e952e5c6ec6ecdfa4387d5f83c2e52558a036555f0e7365e9e0e27744ad7",
-      "record_id": "138f58360e2af4d52c49afe0bb7020082f2d9f989583db9ebc17774b41fdc06a"
+      "record_id": "2d8855379c69ae257a95e1d13472413e772a8b8e66e77107b0ad468fd9fbd4ee"
     },
     "meta": {
-      "correlation_id": "24852df9257c426d99e16a6e572f4921",
+      "correlation_id": "563e78d0d7bb4192b10896defac54727",
       "source_status": "ok"
     }
   },
@@ -36,7 +36,7 @@
       "city_slug": "hamburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:37.187190Z",
+      "retrieved_at": "2026-12-12T09:00:44.306624Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -56,10 +56,10 @@
         "year": 2025
       },
       "content_hash": "2737a8d22058decf8c20263c7b1c08dd6e56b037c91bf27f655b69598dcb6064",
-      "record_id": "515d94563db754380e46ecd093d0f1056a257cd16519e326ff03a46008a8ec18"
+      "record_id": "76067f9183ccca4789b2678b7eadcb203391b510eb78c1628bf6bb15a01dfe89"
     },
     "meta": {
-      "correlation_id": "9d9ac7820f65455e9a51a120c36caf10",
+      "correlation_id": "87ee2ed9daa84d3987f39462acd0bc2c",
       "source_status": "ok"
     }
   },
@@ -68,7 +68,7 @@
       "city_slug": "muenchen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:38.133965Z",
+      "retrieved_at": "2026-12-12T09:00:45.273246Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -88,10 +88,10 @@
         "year": 2025
       },
       "content_hash": "ee73f90c8b82a331ac59038392aead7c3cb82c2d34de144763f13cd4cbd40f64",
-      "record_id": "b6a98c5a9160f1d7876eefb69c761ba4b3ee31682ef2d035a1a98626fe7a4da8"
+      "record_id": "db1ef1aff9c5c85e558c3f56f64bac2edd901eef12d8f903ffc0c3c6dc983bb2"
     },
     "meta": {
-      "correlation_id": "eb0a88cb0f4a4d91adec30d5f360e1d4",
+      "correlation_id": "2de731a682bd46179bc7f19e1404778f",
       "source_status": "ok"
     }
   },
@@ -100,7 +100,7 @@
       "city_slug": "koeln",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:38.618535Z",
+      "retrieved_at": "2026-12-12T09:00:45.765043Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -120,10 +120,10 @@
         "year": 2025
       },
       "content_hash": "012c7c3b8362822e0ad638429de49ab5a42a40f0af65117f51a830d4ca5d350e",
-      "record_id": "d6a8ad24a5f2fa141ff2dd10109ffcf2aac94f2d4073d29b09abc49ad63e20da"
+      "record_id": "f654883d2af50f105e5abbc03121409f03d488453a30e1b3e69a557ee9201cb6"
     },
     "meta": {
-      "correlation_id": "0ba0394a25c04d0bad804efd56c05f8a",
+      "correlation_id": "99cf8db833ab439eb86049a4d762aa4c",
       "source_status": "ok"
     }
   },
@@ -132,7 +132,7 @@
       "city_slug": "frankfurt-am-main",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:39.125118Z",
+      "retrieved_at": "2026-12-12T09:00:46.341786Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -152,10 +152,10 @@
         "year": 2025
       },
       "content_hash": "04e00a62c63ba8df6f68be5dcbc15aa983074c6cb85bcc291c3b0a4d30fec3be",
-      "record_id": "70337c8cf55baa2992a7eaf7185ec9c2eafe1abe52d72dda282e225e3c4aecb9"
+      "record_id": "cb97b1ba1bbc91adaed7d0c6d76ee1d3f759da0b6bebc657bb8adfa92ca12e32"
     },
     "meta": {
-      "correlation_id": "a9f6acb00a694f20b63ae148ec822f93",
+      "correlation_id": "f6bd64390fe4440a8bc9828bf39224ab",
       "source_status": "ok"
     }
   },
@@ -164,7 +164,7 @@
       "city_slug": "stuttgart",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:39.619810Z",
+      "retrieved_at": "2026-12-12T09:00:46.751533Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -184,10 +184,10 @@
         "year": 2025
       },
       "content_hash": "4522acbe61eb4301f684b7f26451a44295c6e21b8411ab5bc40fd851bcada1e5",
-      "record_id": "0a7fe7409fa7145f05fb2ea1ec30e711474317b9171303b0df7bcc6d170122b1"
+      "record_id": "09f2d915bd0a6bb52219429c7bf8d317e88aec0feffdbc7e7b029ecb31aab8a4"
     },
     "meta": {
-      "correlation_id": "cec0453232fb469bb45b06896623a491",
+      "correlation_id": "952145a128234f31bd74117264342b32",
       "source_status": "ok"
     }
   },
@@ -196,7 +196,7 @@
       "city_slug": "duesseldorf",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:40.117053Z",
+      "retrieved_at": "2026-12-12T09:00:47.273036Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -216,10 +216,10 @@
         "year": 2025
       },
       "content_hash": "6fff4a976b69593fdadc09cae64a0167b9eaa4e958783244956f00a43e8d64e8",
-      "record_id": "34b8dd2ef1dd53d261bb97b16a92a3c737762115dca74fad96d65b690c2fddbe"
+      "record_id": "7dac9269c41979e13cc5ebb4af521ee4c34d4a8c999def65d5a00683102a8b3e"
     },
     "meta": {
-      "correlation_id": "860a841988124db69aa9ffd2e3359b8f",
+      "correlation_id": "48465e77efa6448f950e837743a4514a",
       "source_status": "ok"
     }
   },
@@ -228,7 +228,7 @@
       "city_slug": "leipzig",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:40.617348Z",
+      "retrieved_at": "2026-12-12T09:00:47.778348Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -248,10 +248,10 @@
         "year": 2025
       },
       "content_hash": "119f581e84bf4b9c1760e855deed6c9fc163682022427f71cc85b4bbbe530df0",
-      "record_id": "64be297e2b8424c065b34aefa59a8eceb5e0a3657b11de567dabee42ee7f932e"
+      "record_id": "8ded9833bc1b7c196c6c54a8ad088091eefad9c34408a0c6def53826a6456eae"
     },
     "meta": {
-      "correlation_id": "6fe6f17fac22415f8eb7b1bb5ffefc07",
+      "correlation_id": "e7f9a7f0717d4a9cb9c2f25dc800ff49",
       "source_status": "ok"
     }
   },
@@ -260,7 +260,7 @@
       "city_slug": "dortmund",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:58:59.827206Z",
+      "retrieved_at": "2026-12-12T12:18:39.862589Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -280,10 +280,10 @@
         "year": 2025
       },
       "content_hash": "1d2c2e4ba297992921ca85b2ce944be43449e5930edff42fcbc4d558236eaabc",
-      "record_id": "fad00603f816a8b5c9a63a313dcd046210d26cc104a1c840bf0759b00b60bf56"
+      "record_id": "378af2babb3e64fcb1bf14129f6b3dfe8c7c13b8ec5f3b5c33503a7329455bff"
     },
     "meta": {
-      "correlation_id": "f1bf83ec37cd4fa0a40a8383bec710e4",
+      "correlation_id": "f5e7fa7b47cb44aca9463b60816cf714",
       "source_status": "ok"
     }
   },
@@ -292,7 +292,7 @@
       "city_slug": "essen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:00.033013Z",
+      "retrieved_at": "2026-12-12T12:18:40.123027Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -312,10 +312,10 @@
         "year": 2025
       },
       "content_hash": "fa55d2fef4e0cf59081d85404c4e2fe5776667b0ee7ea1de6907e3779d772e6d",
-      "record_id": "6b1ba934502cce9b12b9841ea8313821ff42a254dedd4cd0d8dad193cec4381a"
+      "record_id": "25fe594fc4c1bbf0a05bd7b467f8b7b265e40aeba01e1125b86c3a6406820cec"
     },
     "meta": {
-      "correlation_id": "4032668203db47b486a1cc527c666e3a",
+      "correlation_id": "78f01c2ed7fa45ee8300f7c1d912f6c4",
       "source_status": "ok"
     }
   },
@@ -324,7 +324,7 @@
       "city_slug": "bremen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:00.232116Z",
+      "retrieved_at": "2026-12-12T12:18:40.403847Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -344,10 +344,10 @@
         "year": 2025
       },
       "content_hash": "4f7e2a10c4000f1b349ff3ceef2c5cf8295cfeeae7572cc047934c3ea1dff3c0",
-      "record_id": "bffa2aa10c2fb7451842ecaf5fb25fe5219e664d6cc2ede875902712cb90102c"
+      "record_id": "4ecfeb41b8cb1a298aadd4cd34bb3e6c6c360b60efd7e3cc113e5aa90a25700c"
     },
     "meta": {
-      "correlation_id": "dea27affbc2341ef87f2c4e028ca0955",
+      "correlation_id": "5867038e781341a8be477721a0d0ccc3",
       "source_status": "ok"
     }
   },
@@ -356,7 +356,7 @@
       "city_slug": "dresden",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:00.453538Z",
+      "retrieved_at": "2026-12-12T12:18:40.744427Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -376,10 +376,10 @@
         "year": 2025
       },
       "content_hash": "50acb168a2f5f4622ccb99302b508aa7d0e7b647d12cc61f2d453a812435de92",
-      "record_id": "3f8f1656095fc9de3955c2219aed3b93a526619ca30d58d315681c9c7b46ae75"
+      "record_id": "0ed4a8edf78548a5082e305fc7c9b56de4f862471d160d65f895ea3652601519"
     },
     "meta": {
-      "correlation_id": "12c5bdb87051463a908fc2cde9436661",
+      "correlation_id": "793b824f9d9e41999c7952035902932d",
       "source_status": "ok"
     }
   },
@@ -388,7 +388,7 @@
       "city_slug": "hannover",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T08:18:41.113938Z",
+      "retrieved_at": "2026-12-12T09:00:48.275245Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -408,10 +408,10 @@
         "year": 2025
       },
       "content_hash": "674fc82f37e00a652d22d12120643e0eba50becac2ea3ae67b66a54c4bfcc268",
-      "record_id": "9609df9d959d756224f5d9ec2fe1ef517c675a507822a8f0781b99625ef28f55"
+      "record_id": "ed710bae8c2326cad8c2b795d323604517c8f5f72e59cd3e925e93f586dbce1d"
     },
     "meta": {
-      "correlation_id": "9bf78331cd0f40adab4f319fcd1580a7",
+      "correlation_id": "ef2b9292b6d943138f10254c0fca8c00",
       "source_status": "ok"
     }
   },
@@ -420,7 +420,7 @@
       "city_slug": "nuernberg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:00.750800Z",
+      "retrieved_at": "2026-12-12T12:18:41.385866Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -440,10 +440,10 @@
         "year": 2025
       },
       "content_hash": "fc3e2d5160b03fa28cf823a5f77e68e42aac5ec141b01ef4326328486597122d",
-      "record_id": "ff834964c9df7d14714e5ebc46a87d8c510234e6ea44bd0d0c43fe713c22bd79"
+      "record_id": "f764221c3868abc6e394525b84faea0c7f05df9e84af8b757026960fdea22779"
     },
     "meta": {
-      "correlation_id": "46379b4e431a474788dc20ce5541ae61",
+      "correlation_id": "55e10a8d31ca4da3a50505f498fe1eac",
       "source_status": "ok"
     }
   },
@@ -452,7 +452,7 @@
       "city_slug": "duisburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:00.867530Z",
+      "retrieved_at": "2026-12-12T12:18:41.695301Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -472,10 +472,10 @@
         "year": 2025
       },
       "content_hash": "a60161415237d55375402901093bd218f3d7336a0424bf55bda9740ee27698ff",
-      "record_id": "f05b0b6fb287b9f74485d044bac98877fb9e5c9ef8bd217dd93570dfdbd6f990"
+      "record_id": "ed1c4eddb5131ae6d50c6d92a9001f546fd9d8728d61fa9f7b5ec02181a20dce"
     },
     "meta": {
-      "correlation_id": "f3545ac145a1426281494574d2b8e874",
+      "correlation_id": "f36776a6bbf74e409c27dfab2d746c2d",
       "source_status": "ok"
     }
   },
@@ -484,7 +484,7 @@
       "city_slug": "bochum",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:01.059711Z",
+      "retrieved_at": "2026-12-12T12:18:42.023207Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -504,10 +504,10 @@
         "year": 2025
       },
       "content_hash": "ea3fe42bdaa32380f6eb2339076765acc5983eee877695345eb8a6456cc24140",
-      "record_id": "9dc5168d46aac760a7d4fb7b1e77a7769e9199e56ed3684b0c96387d3fa27fae"
+      "record_id": "0c83bcbf3f4e5c749bb069f7fd14e98bc4dff0cee4c0cb4211189fb9ce41959e"
     },
     "meta": {
-      "correlation_id": "bb992b22fc7847dbba62810381c39333",
+      "correlation_id": "9c56559d872b464dbfcdc0975cad3c5d",
       "source_status": "ok"
     }
   },
@@ -516,7 +516,7 @@
       "city_slug": "wuppertal",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:01.156690Z",
+      "retrieved_at": "2026-12-12T12:18:42.304385Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -536,10 +536,10 @@
         "year": 2025
       },
       "content_hash": "e4ff6219eafec2664a26c600aa56ea4ba83a8ef38d5c9f96a27bd97e74a02790",
-      "record_id": "06927b009aedec5c399e69e869139ba695715b78e3e6e0de423f3a47269b6852"
+      "record_id": "7bad6709f2f5ad83779c49aebda959d0c6c841ef04895622288247b8907a0def"
     },
     "meta": {
-      "correlation_id": "04d747b5deb94274b30fd8485a4b7ff7",
+      "correlation_id": "7a5ea20f34b54a5ba1844a3d817068e6",
       "source_status": "ok"
     }
   },
@@ -548,7 +548,7 @@
       "city_slug": "bielefeld",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:01.373463Z",
+      "retrieved_at": "2026-12-12T12:18:42.606674Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -568,10 +568,10 @@
         "year": 2025
       },
       "content_hash": "0b2d10ff8e77143641a720d404664cd6ceacc668be63341f9e4fb3d6a8e84f3f",
-      "record_id": "1f3b9fd18e3b1f937ae0f8cd47d0512ebbfc5702b12715ade945aee197f4c845"
+      "record_id": "238b78e382c750b14db570700c861c508a340aa606b6ef3a98774ebc46c48359"
     },
     "meta": {
-      "correlation_id": "5b6405c84edd4b4589314155e8803efd",
+      "correlation_id": "9f97d1470ace434abdb4e045a71825dc",
       "source_status": "ok"
     }
   },
@@ -580,7 +580,7 @@
       "city_slug": "bonn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.164016Z",
+      "retrieved_at": "2026-12-12T12:18:42.923593Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -600,10 +600,10 @@
         "year": 2025
       },
       "content_hash": "a6d08db4168b5b9ee1b180fd05048bcad22a9816208eaf0fd57a82a78c5489ec",
-      "record_id": "53060a2832e86b9ae697a3d6d55cf70d66e8e133b9b735223d5b01cd9201c472"
+      "record_id": "a905d8c8c517ff24fb89f8b1a9f466d825babfe17bcf97de6c511a7add6b0b95"
     },
     "meta": {
-      "correlation_id": "f84bf40aedd143de9d589433cde28e4a",
+      "correlation_id": "30b4e241316e4602baa45ed89e78218a",
       "source_status": "ok"
     }
   },
@@ -612,7 +612,7 @@
       "city_slug": "muenster",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.266892Z",
+      "retrieved_at": "2026-12-12T12:18:43.244208Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -632,10 +632,10 @@
         "year": 2025
       },
       "content_hash": "ff66da7c231a7d3d3fefb7ac7a23ef9d57457970bb0f6d95414e22f618571f0b",
-      "record_id": "3bdec2c5d53c26468c510b7d8908bcf6a413a8885af35902df8f60d710b5326f"
+      "record_id": "2a6995ad12d631373a2ae7bb1ad503868003f1140ffb215c1eee4db44175e94e"
     },
     "meta": {
-      "correlation_id": "e45c48dfd2204c23888ed4ca070fc7aa",
+      "correlation_id": "572d06d277e04c45a60744b5413b1391",
       "source_status": "ok"
     }
   },
@@ -644,7 +644,7 @@
       "city_slug": "wiesbaden",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.383369Z",
+      "retrieved_at": "2026-12-12T12:18:43.551250Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -664,10 +664,10 @@
         "year": 2025
       },
       "content_hash": "2bd375c7796f145825742f33b237fee9daac2f12fa2b8c069ba842b24e1408ee",
-      "record_id": "bc7c6479bea0bae254524eb1f6503c9fa49b0328fc97df63cdd0b51f6ef58264"
+      "record_id": "632fa5dc6fb2cdc1ecc3c04730214e1ff07829240c6abe6b1b40a8aa8367ba9f"
     },
     "meta": {
-      "correlation_id": "cc917d134a8c44e398755d1cef7e80a2",
+      "correlation_id": "855a053eac2c487b8a6ba926137216f2",
       "source_status": "ok"
     }
   },
@@ -676,7 +676,7 @@
       "city_slug": "kiel",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.486822Z",
+      "retrieved_at": "2026-12-12T12:18:43.844338Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -696,10 +696,10 @@
         "year": 2025
       },
       "content_hash": "435655a592a70000aa927f2164f5ac934bd9b520026824bf70e9e56075e90b03",
-      "record_id": "5f1f4a27f04d6656e39053b2274aa8510a17a4e13dd0a0212fd35780456b7cc7"
+      "record_id": "a620307b96b7102341d8db466331e3c16222f74b514e373aef6a4abe25280025"
     },
     "meta": {
-      "correlation_id": "0a8c2767085e4a62a3eed1ecf5df5ba0",
+      "correlation_id": "dff084bc47ce4d61bc9413091d43ced1",
       "source_status": "ok"
     }
   },
@@ -708,7 +708,7 @@
       "city_slug": "mainz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.691757Z",
+      "retrieved_at": "2026-12-12T12:18:44.131445Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -728,10 +728,10 @@
         "year": 2025
       },
       "content_hash": "d1eb0c0ed0670522b7aa672a3968c10c62b94e02d7398ccf19f8132c25fc5cb6",
-      "record_id": "62ef996ebec1e369f690c7fccf315f04199f8683de43dc9847fd17133267fb1a"
+      "record_id": "b680f3a93c8dbb493cb2f6a50ba2058f219fd28fb532d484ca665c27407b5160"
     },
     "meta": {
-      "correlation_id": "a838672b43504a4a9faeddb0380f1775",
+      "correlation_id": "5160ac11c4434128b13d00bdacaac2df",
       "source_status": "ok"
     }
   },
@@ -740,7 +740,7 @@
       "city_slug": "magdeburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:02.899748Z",
+      "retrieved_at": "2026-12-12T12:18:44.396623Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -760,10 +760,10 @@
         "year": 2025
       },
       "content_hash": "b61047f12a6324bf28cddb9a1d944761c3c5316dce26ace010740f7e1a22dfca",
-      "record_id": "e4fa3c5d5108e5f5179a03af212c3dccd0912c55f164ac7099612e239d0fac7c"
+      "record_id": "15114e1220494fd5d62dabab5ad7e51ad808a3fbc8565631c03045e774f10013"
     },
     "meta": {
-      "correlation_id": "2ebbdded962c4946a5afcd3b5fee4dee",
+      "correlation_id": "04f35c1f368845758dd12a6b9a68040a",
       "source_status": "ok"
     }
   },
@@ -772,7 +772,7 @@
       "city_slug": "erfurt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:03.103365Z",
+      "retrieved_at": "2026-12-12T12:18:44.670506Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -792,10 +792,10 @@
         "year": 2025
       },
       "content_hash": "ef167ab787d3366a3ff29f0ef4c0356d3ec26c286b1948363d74665d4c9b5d1c",
-      "record_id": "36d52cdb8d1c092b01a2547e13b99175c22d4ad7bd31cd7fb8d57b8dfbfcfcc1"
+      "record_id": "9088544215360f8eb5a1affedf4afe00d5c26d98c9104f97bf296f3055a18c28"
     },
     "meta": {
-      "correlation_id": "3f4d4d679bc6469da5492baa655ff88a",
+      "correlation_id": "9c40348f474844f9b2a9eaaa90acb958",
       "source_status": "ok"
     }
   },
@@ -804,7 +804,7 @@
       "city_slug": "potsdam",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:03.312789Z",
+      "retrieved_at": "2026-12-12T12:18:44.944601Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -824,10 +824,10 @@
         "year": 2025
       },
       "content_hash": "84c71c0a7a91b3d8b4fb7a1f0ef9882aad961439abdac5bbf7d793001e657eff",
-      "record_id": "d03dd09a663599aa615cee400b72ea32a36d141dae63e2c504236d45b0bc957a"
+      "record_id": "7ec3f3bffd6fe19e1b2aa04dfb3552ae514cff28cbea17121c653e04c2a3a386"
     },
     "meta": {
-      "correlation_id": "0a631b6f131d4ef0beb7c3be52e3a287",
+      "correlation_id": "06990b5b852c454d83fb462db336560e",
       "source_status": "ok"
     }
   },
@@ -836,7 +836,7 @@
       "city_slug": "saarbruecken",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:03.519104Z",
+      "retrieved_at": "2026-12-12T12:18:45.243252Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -856,10 +856,10 @@
         "year": 2025
       },
       "content_hash": "d845eeff77c519f62552c1e9dd7b171704c5998d89ee465251ff9e5feeef3f00",
-      "record_id": "fec35f3852342321f8dfdd3f7f84bb598c142159d245c9d5110da8d150356bc5"
+      "record_id": "af25feeaa2f431f4a6bab65eb5a66ba0c16ef602408a40970c39087007cf498e"
     },
     "meta": {
-      "correlation_id": "42e0dd7a154f4103ae2afb483ff02f5d",
+      "correlation_id": "1299f36d1f414c91a2cb1bd887b26d8a",
       "source_status": "ok"
     }
   },
@@ -868,7 +868,7 @@
       "city_slug": "schwerin",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:03.724468Z",
+      "retrieved_at": "2026-12-12T12:18:45.530488Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -888,10 +888,10 @@
         "year": 2025
       },
       "content_hash": "4aeab44dddf0615cc9d5d78a7e5c15f95abf0ed7718a8ddfdc872a60ba831dc8",
-      "record_id": "1ef29cfbda7b82a61cd05e2d23fae2cfdee5b3998074c860528dbac199649301"
+      "record_id": "507433e25169f81944ac6d90624344a71af956de995b454cc0767371a882c59c"
     },
     "meta": {
-      "correlation_id": "ab492bfe06894cc8968a9b2f7c3c41b3",
+      "correlation_id": "5a78f07556004722bd835eb135efba81",
       "source_status": "ok"
     }
   },
@@ -900,7 +900,7 @@
       "city_slug": "aachen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:03.828596Z",
+      "retrieved_at": "2026-12-12T12:18:45.800810Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -920,10 +920,10 @@
         "year": 2025
       },
       "content_hash": "881a321658cac03a747376a474db0afd23d95fed7a8993207c0f61e9169c7480",
-      "record_id": "92031ac1b6d7579ee8e2eb1017699375738b158eabcd9ec910ad298dd4267970"
+      "record_id": "98ef66857dc74491e1f85a2e15be7e775e369ebf40a664dd7c1833f76cfe8756"
     },
     "meta": {
-      "correlation_id": "8f0f69a780b245dc8c33c74b9203343c",
+      "correlation_id": "42f2cde9b3504669a3f03efd7edd2c61",
       "source_status": "ok"
     }
   },
@@ -932,7 +932,7 @@
       "city_slug": "augsburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:04.026015Z",
+      "retrieved_at": "2026-12-12T12:18:46.054559Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -952,10 +952,10 @@
         "year": 2025
       },
       "content_hash": "3d5e5491fe863713475968a50027104695ecaf49d6b6dc71bea5d82c69715579",
-      "record_id": "6824b54d9da11492c485d67c1a102f63023b72df81ab89712c293f12cda2d2fa"
+      "record_id": "65878f9ccc755826da0f4da2c7970a309eef76557911ab437fab226fcb699001"
     },
     "meta": {
-      "correlation_id": "37cd10301f1c43e4bd3e17566cd3e9cd",
+      "correlation_id": "05511f9038804578b461c87617990163",
       "source_status": "ok"
     }
   },
@@ -964,7 +964,7 @@
       "city_slug": "bergisch-gladbach",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:04.233124Z",
+      "retrieved_at": "2026-12-12T12:18:46.298077Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -984,10 +984,10 @@
         "year": 2025
       },
       "content_hash": "98db7f2735784534bd26c78cbe42a543f13584d5083bde1c3151b26aafb656cc",
-      "record_id": "b7087b10c15d012d6474111619e1ccbcb6b811add9755aab48b121d7fe3fb5ea"
+      "record_id": "3ae4a0538e71644e506aea854e6daab915b8628b2e882299835b7637ca8de905"
     },
     "meta": {
-      "correlation_id": "cf9503be222d4da18899955e591c03b1",
+      "correlation_id": "3528fc12949448a0a1df2195d50df286",
       "source_status": "ok"
     }
   },
@@ -996,7 +996,7 @@
       "city_slug": "bottrop",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:04.440806Z",
+      "retrieved_at": "2026-12-12T12:18:46.546932Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1016,10 +1016,10 @@
         "year": 2025
       },
       "content_hash": "22d8546fa778cfd1d5be935c78c40df06400e38494f5598c05d39311b711fe7f",
-      "record_id": "54fe2486cdc453bbb928f4c5ccb3182261bab55595f269419b434671070f8a89"
+      "record_id": "b3ddb15c4d246ad282c19a71d867b3c6440e5345af6687bfd1e9fd351d128511"
     },
     "meta": {
-      "correlation_id": "1edb2d8b1fe244dcb1380585a80b4275",
+      "correlation_id": "265693bd0ed7435baeeb3202f79ce788",
       "source_status": "ok"
     }
   },
@@ -1028,7 +1028,7 @@
       "city_slug": "braunschweig",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.298625Z",
+      "retrieved_at": "2026-12-12T12:18:46.806472Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1048,10 +1048,10 @@
         "year": 2025
       },
       "content_hash": "62743ad3bc64b04ddf152d5755a947387d4915e8db6bfed4204289c265e415bd",
-      "record_id": "442c57168d05602a364bb1223d778fc1e873c1fcc6ec536a9c73026290e5683b"
+      "record_id": "191bbe0259ba02e20c1f464dd1cb1df26d61974d58428f9b874ffcbdc713525f"
     },
     "meta": {
-      "correlation_id": "a4c77fdb675b4d408ba39021b89c1895",
+      "correlation_id": "9037263a19ff4468ae5e2c87a6a9cba6",
       "source_status": "ok"
     }
   },
@@ -1060,7 +1060,7 @@
       "city_slug": "bremerhaven",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.400502Z",
+      "retrieved_at": "2026-12-12T12:18:47.080043Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1080,10 +1080,10 @@
         "year": 2025
       },
       "content_hash": "5c8556741402298a603646bb9c819cc3ec37369df3a89b39cac56fb657dd11e3",
-      "record_id": "980316cd4ee5fb6a4e60fd97ba659a93552c375c038f58e86c487cee6c12e38c"
+      "record_id": "8bbb5eb361a1231b33a692a88e402a76d5c07d1a6a78f7fca213a2a64c56b6a6"
     },
     "meta": {
-      "correlation_id": "92ef17835d7644339de99d8686084d8c",
+      "correlation_id": "c8a3e1d4eeb047859db29d1e4385d174",
       "source_status": "ok"
     }
   },
@@ -1092,7 +1092,7 @@
       "city_slug": "chemnitz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.505604Z",
+      "retrieved_at": "2026-12-12T12:18:47.333439Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1112,10 +1112,10 @@
         "year": 2025
       },
       "content_hash": "7429ac421d0487203701c1ce915e46195756c79ecd7db029cca493a04fac5c9f",
-      "record_id": "74fd2239335c6159588435cc5605fb0844ba090308a64bc1f42e50a0b773a013"
+      "record_id": "d504de3cbebeaf7f6f06e77cb0a0b57fbdf3e47c2bba4b0e7706658f89dd6521"
     },
     "meta": {
-      "correlation_id": "67e3f47eeb09466694fa7c4ade68604c",
+      "correlation_id": "1533fbf1a34d4086b6c7abf6160e3343",
       "source_status": "ok"
     }
   },
@@ -1124,7 +1124,7 @@
       "city_slug": "cottbus",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.640650Z",
+      "retrieved_at": "2026-12-12T12:18:47.579912Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1144,10 +1144,10 @@
         "year": 2025
       },
       "content_hash": "cfbcd587a2016850df41ed2140679d8b8c3962272e89b38ff6808df0f334c637",
-      "record_id": "bedecdc329701f2804c48b18d0ab29586dd4834c8d030bdcca9991521a6f9251"
+      "record_id": "210657316513bde9b5367e6f20336da006a6383788897d82073e9f4599b40643"
     },
     "meta": {
-      "correlation_id": "e16cd5efe0e34928b4b5f29abf61bb6f",
+      "correlation_id": "db6cf46f206a4141a778ec951ce43263",
       "source_status": "ok"
     }
   },
@@ -1156,7 +1156,7 @@
       "city_slug": "darmstadt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.797762Z",
+      "retrieved_at": "2026-12-12T12:18:47.812886Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1176,10 +1176,10 @@
         "year": 2025
       },
       "content_hash": "1e0b61be1cf2ad4486750a15931cc248a1f4f2810e5b420540d180e1b445b3a2",
-      "record_id": "c83c815b30d25f888666ada8d11391d66066da3f24441c790b29f1e306ca4277"
+      "record_id": "2e27ff4996f7078e46cfa80ec9f1ad4dfcc285aac22f4c25d182e57f39c71667"
     },
     "meta": {
-      "correlation_id": "00176e21b95d48fa8a790ec8e09b7502",
+      "correlation_id": "bfd81cdce6284e6f90651aee70709e7b",
       "source_status": "ok"
     }
   },
@@ -1188,7 +1188,7 @@
       "city_slug": "erlangen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:07.935945Z",
+      "retrieved_at": "2026-12-12T12:18:48.063452Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1208,10 +1208,10 @@
         "year": 2025
       },
       "content_hash": "ab52cc9127bca432be28b83b3c5ac65d0186163901f581776ca6a539ad9ea4ad",
-      "record_id": "be0abaea4714ffe7f1794e911c32bef9b8370c27b04faac6b335da1eea78a0be"
+      "record_id": "058da6d139ae7aa11d2d39965cf26523b1fa31b95f944a79dc4cddb06b5cf71e"
     },
     "meta": {
-      "correlation_id": "442a6def92e34188a4a8f3b143f456ee",
+      "correlation_id": "ba36ac3f910c43c6be5e756d35e88e53",
       "source_status": "ok"
     }
   },
@@ -1220,7 +1220,7 @@
       "city_slug": "freiburg-im-breisgau",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:08.118191Z",
+      "retrieved_at": "2026-12-12T12:18:48.323101Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1240,10 +1240,10 @@
         "year": 2025
       },
       "content_hash": "f5e4263af46f0d389632a54d01392cfc62e66dd9cdb452d60d178f010951ded7",
-      "record_id": "ef9144d039949f296a1ceba8237a93a5f30a7594bfc5909cbad5fcaa3abca41e"
+      "record_id": "df38f7a502145f6b940fb601a892d38334d83c4b5402cbecd1759c3757872a58"
     },
     "meta": {
-      "correlation_id": "f572f97d6ebb4fbd9dcb3aa8847b84b6",
+      "correlation_id": "746b73593c52417fa8ec47288068abaf",
       "source_status": "ok"
     }
   },
@@ -1252,7 +1252,7 @@
       "city_slug": "fuerth",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:08.222826Z",
+      "retrieved_at": "2026-12-12T12:18:48.571775Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1272,10 +1272,10 @@
         "year": 2025
       },
       "content_hash": "c665ffb50f391fcc382265be103a74dee1ed6855bd2d8f79022f991021b9c66b",
-      "record_id": "e538aec756913fc8f0c65c9cfbc5c49ea9b55b7cb3b1949607c1f43540f202ce"
+      "record_id": "4e4dd9a1143b24cf53be76634b2c7501a9ea7c263c1e9ea8a828e007aac3c05f"
     },
     "meta": {
-      "correlation_id": "d63852002a6a4c2a84a24d382bc4fc75",
+      "correlation_id": "8182fe8344c1493b9a01d733194dfeb7",
       "source_status": "ok"
     }
   },
@@ -1284,7 +1284,7 @@
       "city_slug": "gelsenkirchen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:08.426718Z",
+      "retrieved_at": "2026-12-12T12:18:48.835227Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1304,10 +1304,10 @@
         "year": 2025
       },
       "content_hash": "4bb61320457113bc03735a09a0e40910eee5cf3a9855f7b52d67afdbdb9b3658",
-      "record_id": "f9efcf62d6706e0962d8fd16a657665749bccff9c314f8cd26ecae6be7e3d6f3"
+      "record_id": "1527c9e12eecc015da913f8a65ae57a6c5c48087b3a3770693146892b282bfa9"
     },
     "meta": {
-      "correlation_id": "061b5019d80340a5b75ae0af5152c514",
+      "correlation_id": "cad7df1dfa40425dab4a7a71ec145ded",
       "source_status": "ok"
     }
   },
@@ -1316,7 +1316,7 @@
       "city_slug": "goettingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:08.651243Z",
+      "retrieved_at": "2026-12-12T12:18:49.094846Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1336,10 +1336,10 @@
         "year": 2025
       },
       "content_hash": "158f5d8eb88ceaa9bdaab6980520bc6699eb778e1887c5ca859541c87961fb7c",
-      "record_id": "6c60b304796184d2561ab19730019d0ce93a591281fc00cad85ed3eec1456008"
+      "record_id": "14ebb7cf4e420b04f6233acd21545daf0128942801a0ed9b131cbe38beb70334"
     },
     "meta": {
-      "correlation_id": "979e2e85233241c2be5a2773302dba20",
+      "correlation_id": "a2a3d1684cf14962962b1d2c4b4aa3a9",
       "source_status": "ok"
     }
   },
@@ -1348,7 +1348,7 @@
       "city_slug": "guetersloh",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:08.836449Z",
+      "retrieved_at": "2026-12-12T12:18:49.334525Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1368,10 +1368,10 @@
         "year": 2025
       },
       "content_hash": "61e8cebed83b9375abfc4e48811a86a39c2f23e4ff3e0aa090fd824f44cbc613",
-      "record_id": "47549ebdc094428784375451442051d68401ab3cfcadb5afbcdb0b1a22995b49"
+      "record_id": "391f130e4902549603bcac8f256e945ebdd316d6e7a424db2073f76cdd905106"
     },
     "meta": {
-      "correlation_id": "e93da3f8dea34bf7ac92ed562dc084ca",
+      "correlation_id": "9ea288d6d2d944c08028118a2541942e",
       "source_status": "ok"
     }
   },
@@ -1380,7 +1380,7 @@
       "city_slug": "hagen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:09.056188Z",
+      "retrieved_at": "2026-12-12T12:18:49.604117Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1400,10 +1400,10 @@
         "year": 2025
       },
       "content_hash": "5ade293686b64c449b5d346c207eee417ef6a653bc28a027f8f49a9e67e942da",
-      "record_id": "e8085bfe9d83edf23fac797e7c3d0e13a59fdf0edc14c698b00e2979b298f6e1"
+      "record_id": "6d958bc7dbb0b1c8a67941ac23e7d209ee63053dc12055f501842c27cbdc3744"
     },
     "meta": {
-      "correlation_id": "0f7b180fd1d84d1d9b3e61a4d305d023",
+      "correlation_id": "25f7835b8759493c8069940f8344116a",
       "source_status": "ok"
     }
   },
@@ -1412,7 +1412,7 @@
       "city_slug": "halle-saale",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:09.236487Z",
+      "retrieved_at": "2026-12-12T12:18:49.844090Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1432,10 +1432,10 @@
         "year": 2025
       },
       "content_hash": "1aac9e77f003e7bc279ad3a736a7fe2c71438c49f9a5fac587945c99c53c9428",
-      "record_id": "140fbb7ee6d2e1a2f12475d10f8bba92fc2a5ac80cd88b4c15fa6350e9bb0cf2"
+      "record_id": "4fee4d5b9d2e5936cac458e8ad732df2107bd3d4733bbf6a74e0d5cad027d4f9"
     },
     "meta": {
-      "correlation_id": "99904841ce674fd492de2309ba432d84",
+      "correlation_id": "4c576bd4d140450f94773e355b7fd2a9",
       "source_status": "ok"
     }
   },
@@ -1444,7 +1444,7 @@
       "city_slug": "hamm",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:09.332312Z",
+      "retrieved_at": "2026-12-12T12:18:50.094492Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1464,10 +1464,10 @@
         "year": 2025
       },
       "content_hash": "3e8327876593d8d2488fe34f8a734abae6b66f9742a4cd91222be294b0f3a1e6",
-      "record_id": "768bed6c4bc3e4078367da467640003f65b896984f78776fcb046c8dbb15910d"
+      "record_id": "6aaac80bb0ee8ad52966486c9c1693ec9f45f1e6990a9a39641651eab8203dcf"
     },
     "meta": {
-      "correlation_id": "6a3b7bd33a094956a14cb3330774266f",
+      "correlation_id": "adff46086b9b42648ccb4a15b73ebd2a",
       "source_status": "ok"
     }
   },
@@ -1476,7 +1476,7 @@
       "city_slug": "hanau",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:13.945177Z",
+      "retrieved_at": "2026-12-12T12:18:50.347766Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1496,10 +1496,10 @@
         "year": 2025
       },
       "content_hash": "04069092303057f1db68a9fa47649cd8a3742070ed88c2379bc399f3cd8d8ac4",
-      "record_id": "91a22989796b850209b9e62cd71c960f87b1496b33d1147aeba1e706e002bf56"
+      "record_id": "346fd5ea77b9ba1db0038d3a8fc5915c2ea8a1a414b0a8478a90495d570f2b92"
     },
     "meta": {
-      "correlation_id": "80a2da78d2604a9dac86bcea5190773e",
+      "correlation_id": "ff4ce5aa6df7458dbfac7e1352643c37",
       "source_status": "ok"
     }
   },
@@ -1508,7 +1508,7 @@
       "city_slug": "heidelberg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.065521Z",
+      "retrieved_at": "2026-12-12T12:18:50.603725Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1528,10 +1528,10 @@
         "year": 2025
       },
       "content_hash": "269157f0d6653d6ab2bc50b9bc11addbd5f76fa1dd7a3abd49c302d02df56299",
-      "record_id": "e85dbde2d77197cf780d680b2d8e44a7644b494a62ab1db13b87fe79ec660288"
+      "record_id": "b82c7d7beea3bf3fd806e431c34ebcdfbffa88c5532d470f37a77a160b960d0a"
     },
     "meta": {
-      "correlation_id": "b2ee96fc955a47d2b60c6f0989cdb0ef",
+      "correlation_id": "7aefa54291ff4140ac265b0eef2da543",
       "source_status": "ok"
     }
   },
@@ -1540,7 +1540,7 @@
       "city_slug": "heilbronn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.265669Z",
+      "retrieved_at": "2026-12-12T12:18:50.838397Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1560,10 +1560,10 @@
         "year": 2025
       },
       "content_hash": "6891148f3e506bf3dd5a7f67c1ae7cb96bf9903e268dbec7f10c138b41a0a3a8",
-      "record_id": "a1d6a237c8e7a10d549dbe65afaed9fa9bee3ca963888d803251ac3569a226bc"
+      "record_id": "55f3d3e362b7d236c1f72bfe2b092357a2ccae1414067bea10fa878736bb852c"
     },
     "meta": {
-      "correlation_id": "00283cec0d804e95b1f9a77dc3315aba",
+      "correlation_id": "9f33a0c7376f4989a067ca39707bb9fc",
       "source_status": "ok"
     }
   },
@@ -1572,7 +1572,7 @@
       "city_slug": "herne",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.499783Z",
+      "retrieved_at": "2026-12-12T12:18:51.091150Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1592,10 +1592,10 @@
         "year": 2025
       },
       "content_hash": "edbc616b339954e8348e457e7e11901b049ded507872a61fed0f77700e940187",
-      "record_id": "0122205eeb9ea20baee2747387e671c751150c40dbc1e32ebbbbb015c53686c4"
+      "record_id": "56b139a6a32a51ab8eb08994e1c2262cd3cd88c17a5097e9128aac7bd02f36d8"
     },
     "meta": {
-      "correlation_id": "1dbf75c0bc3f434aaab8d5565207348f",
+      "correlation_id": "0de7c07ff9a34563bd6b78c0c101c460",
       "source_status": "ok"
     }
   },
@@ -1604,7 +1604,7 @@
       "city_slug": "hildesheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.696182Z",
+      "retrieved_at": "2026-12-12T12:18:51.348549Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1624,10 +1624,10 @@
         "year": 2025
       },
       "content_hash": "2a6ebe7670f1a8ff6f7782426db57ae583c3d8a633422621a4aaa4d8ca82b400",
-      "record_id": "b8808a2ba5048ebe37163c95d0a470deaeb6af676882f58eabd71cf99aa49e17"
+      "record_id": "ef616d1807f9b008bce84dead6014a5610ce165b464c97f9118e1410684b2792"
     },
     "meta": {
-      "correlation_id": "155aa48458f54751874dd0f1ad3ca444",
+      "correlation_id": "f2274999a3a94c63be95b0ab1a61619c",
       "source_status": "ok"
     }
   },
@@ -1636,7 +1636,7 @@
       "city_slug": "ingolstadt",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.876743Z",
+      "retrieved_at": "2026-12-12T12:18:51.607414Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1656,10 +1656,10 @@
         "year": 2025
       },
       "content_hash": "125999ea65f710ba61869ea7611052ee949d113569592406852ccc371be6a3fb",
-      "record_id": "52a81115639403a0f5502bea1d57d8e51c5a02780c6a0663d6ed7c4631e10558"
+      "record_id": "526639f64ebc5d8a7ae9d8715005ba2567b1e90a1bd14f58522699cbd9e16b5b"
     },
     "meta": {
-      "correlation_id": "2f8b6f9f39bb420c86bab6b5cf6bfa90",
+      "correlation_id": "aac60f08fed74bee8f9d9734e51d22c9",
       "source_status": "ok"
     }
   },
@@ -1668,7 +1668,7 @@
       "city_slug": "jena",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:14.971981Z",
+      "retrieved_at": "2026-12-12T12:18:51.857962Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1688,10 +1688,10 @@
         "year": 2025
       },
       "content_hash": "9b7cae2aeb597b0767a1a1d376ed93ef05986c73cc964f26f20e9abf07c8ef59",
-      "record_id": "981d6a2fd7ef618e70ea24911e2a34f769167585bf79c354f5186002eb9fa0ca"
+      "record_id": "e41dcd5a4cacf0adf032d69b5ea5c3bd60f6d114680b7405df42dafcbde5523d"
     },
     "meta": {
-      "correlation_id": "d95dd78e9dde4f429b33e323d1cd58ae",
+      "correlation_id": "63a674c1dac24deea3a8388d9da21370",
       "source_status": "ok"
     }
   },
@@ -1700,7 +1700,7 @@
       "city_slug": "kaiserslautern",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:15.088924Z",
+      "retrieved_at": "2026-12-12T12:18:52.104007Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1720,10 +1720,10 @@
         "year": 2025
       },
       "content_hash": "d6f41f48907cb87b0a65b4fffab476a8f0cf319d22cb99e80b83fdd309044ab1",
-      "record_id": "0a9f765653a097c1b5b266e24941a077d1b6cd1adfc2f46e4a32b6115ff5607c"
+      "record_id": "36ce359b6d315763c3ac8b19fe3a458e1debacc5579e9704bf78b99dce5dfb80"
     },
     "meta": {
-      "correlation_id": "fa2200eda0a74e7a98ad20bfd903d20e",
+      "correlation_id": "445f99f9e27a42eeb74580efbbab6c7f",
       "source_status": "ok"
     }
   },
@@ -1732,7 +1732,7 @@
       "city_slug": "karlsruhe",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:15.288454Z",
+      "retrieved_at": "2026-12-12T12:18:52.370353Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1752,10 +1752,10 @@
         "year": 2025
       },
       "content_hash": "61d8757e16760373d1f7d850be857595376540231fae6e633c1ab0382ae56069",
-      "record_id": "703f3fa1ca892158ea39b68bbe3697acb63d1dd85073e2ac1e3619e7e9e37e3d"
+      "record_id": "1c64ea42bb5dcd40683f235c699460d5843670fa73d261ef41777556f57957be"
     },
     "meta": {
-      "correlation_id": "2bb45c0b0d5f4adaafab62398418d94f",
+      "correlation_id": "0746dbceaa24417f875d52d944fbf948",
       "source_status": "ok"
     }
   },
@@ -1764,7 +1764,7 @@
       "city_slug": "kassel",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:15.415827Z",
+      "retrieved_at": "2026-12-12T12:18:52.621132Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1784,10 +1784,10 @@
         "year": 2025
       },
       "content_hash": "3cd5b8ea87bb89efe822c68d03501298e23d25f6862dce387f1d95aedb00b457",
-      "record_id": "819ab2a4ce954c5b9b59c3610c0caab3d0cf93cc7dd370addb0a881b98a8d617"
+      "record_id": "716cb72e51c1904a6fba1f630e90dd9762983032c4a83439f9822044a9006611"
     },
     "meta": {
-      "correlation_id": "6be0929af98a4274bf9688eb11854637",
+      "correlation_id": "a19bf27549c94a788736db2b81d46840",
       "source_status": "ok"
     }
   },
@@ -1796,7 +1796,7 @@
       "city_slug": "koblenz",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:16.753722Z",
+      "retrieved_at": "2026-12-12T12:18:52.958350Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1816,10 +1816,10 @@
         "year": 2025
       },
       "content_hash": "2fafb55c7fdd3e81c60c268da9ee95161d526d78951bb82e2918d8aa55dbf15d",
-      "record_id": "a60eefe06309134aaabc3bb88778f00eba5da49f96ef37ddb0649d2ae234aa7a"
+      "record_id": "43495fab089d2b6cfec42925bf51cd4154e2292544402c39dbd1c38146d22c33"
     },
     "meta": {
-      "correlation_id": "6ad503967cbb4b5687e41e833d70ba60",
+      "correlation_id": "4f6359bf3c124242bbc00c9706dbe949",
       "source_status": "ok"
     }
   },
@@ -1828,7 +1828,7 @@
       "city_slug": "krefeld",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:16.928697Z",
+      "retrieved_at": "2026-12-12T12:18:53.190049Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1848,10 +1848,10 @@
         "year": 2025
       },
       "content_hash": "bd0331f27363923897cda7be734a8688dfa4f1afa62671a806fe02b65009e70e",
-      "record_id": "6f59adbe7f7d7a060c61a6ba2aa721e0063d09de459f3d6d15fb31d15316ce5d"
+      "record_id": "fa1166077c44ae6298552006e21cfcab63ace69281dc2f5207f744b570d46e88"
     },
     "meta": {
-      "correlation_id": "1fb49c6edd1e4ad389c2acabba4f185d",
+      "correlation_id": "8adce3c4cba348a3b2ac134964a9a435",
       "source_status": "ok"
     }
   },
@@ -1860,7 +1860,7 @@
       "city_slug": "leverkusen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:17.136006Z",
+      "retrieved_at": "2026-12-12T12:18:53.459965Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1880,10 +1880,10 @@
         "year": 2025
       },
       "content_hash": "bf1ea3380dc9b43e077e97777f8ec8cbbcfbb83c1b9f2de7032958d923beccae",
-      "record_id": "d59d5cc2c2020b4b2aa551fe9aaaff34f544f163663451c6437843bfcd3b9bbe"
+      "record_id": "24a7ae1aa2a2caba9757445068c4087ee6f8e63ce31db828e4bd3e60d2a2480d"
     },
     "meta": {
-      "correlation_id": "31798edb40d444718d675c20895ab3ae",
+      "correlation_id": "7ad50d7f945e4ea5a4947f12a47816ba",
       "source_status": "ok"
     }
   },
@@ -1892,7 +1892,7 @@
       "city_slug": "ludwigshafen-am-rhein",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:17.339381Z",
+      "retrieved_at": "2026-12-12T12:18:53.710045Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1912,10 +1912,10 @@
         "year": 2025
       },
       "content_hash": "42c76465ec5720acea3dd080cc1feccc4d6a888fc829f4264607258c6d7813bb",
-      "record_id": "1941f4c469c084562be6fdd9e8f6c3e01fad3d3dc07977876a3587c443553b69"
+      "record_id": "3f635a8f316feba3ebb372cd62cb1e5ad94e2a3bdfd7a5cb242bba1dc9d8207e"
     },
     "meta": {
-      "correlation_id": "366a6b14b1a34ac58ac4f7e5d25f2660",
+      "correlation_id": "31021995594e47569a5fe1258143eda5",
       "source_status": "ok"
     }
   },
@@ -1924,7 +1924,7 @@
       "city_slug": "luebeck",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:17.477432Z",
+      "retrieved_at": "2026-12-12T12:18:53.958413Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1944,10 +1944,10 @@
         "year": 2025
       },
       "content_hash": "b2804fdd04997e6e2190b3151749a83538ecdcdfc04f1785b8fb28c4ad6f46e3",
-      "record_id": "537eb2c8e1c4d4fec624a0857f3351c6a3a6429c993d0db36b912e6e57f6df31"
+      "record_id": "acf194aa6f5b6826087a3cb16c7ad12519b121a2418a9b87e7b802ca4d1d3324"
     },
     "meta": {
-      "correlation_id": "50aa8f8e74fb4c6ba6e1fe916490ee14",
+      "correlation_id": "adbe316011f044e6ae7041dc3bfc1014",
       "source_status": "ok"
     }
   },
@@ -1956,7 +1956,7 @@
       "city_slug": "mannheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:17.650242Z",
+      "retrieved_at": "2026-12-12T12:18:54.201424Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -1976,10 +1976,10 @@
         "year": 2025
       },
       "content_hash": "01b4a3b7adcf887411cd0b8670d99084726e7d43ee2479630ce86da2f020e115",
-      "record_id": "08aabf0cc1885d9f5e11bdba3f2e1bd4645d917a53c38a6d173965d06e826f57"
+      "record_id": "45ea7f0f7fa1f00478945fb6df6f26b98fdf7631d22c79394cff16b6d9cc0e74"
     },
     "meta": {
-      "correlation_id": "71cd2141cf6c483bbdff4f428375a490",
+      "correlation_id": "00a146f5160140d79e3055d267419280",
       "source_status": "ok"
     }
   },
@@ -1988,7 +1988,7 @@
       "city_slug": "moenchengladbach",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:17.854278Z",
+      "retrieved_at": "2026-12-12T12:18:54.428741Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2008,10 +2008,10 @@
         "year": 2025
       },
       "content_hash": "7667090e9f41c75b2758bb8a2e9bbca69201446fce46f1d3522ccbc3721da6ff",
-      "record_id": "253592bd0b4e60300d9cf06098af1f16339af1ce93ab591cb8d15a8427e1ff05"
+      "record_id": "6b19d9b675edac0ac921ecc3a53219b98d606aff6ed925499f2158d86154e97e"
     },
     "meta": {
-      "correlation_id": "fc90a4bfb4104c7b93eb12aa6fe946f6",
+      "correlation_id": "3d4009c497d14d7c81b6e7b77ceb96b2",
       "source_status": "ok"
     }
   },
@@ -2020,7 +2020,7 @@
       "city_slug": "moers",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.059552Z",
+      "retrieved_at": "2026-12-12T12:18:54.683558Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2040,10 +2040,10 @@
         "year": 2025
       },
       "content_hash": "5430b51bca4f48629f28894afa96814d01418b711ea9a67a1cce92134f1ea726",
-      "record_id": "23fd65a530238b6dc74b64ff7b8aa9165a4b86ba6e6c1f2932b3f5e4c3c43dbb"
+      "record_id": "77731929e3e551c8787ca64e323a4d43af13f358601fe44cba241e564f738106"
     },
     "meta": {
-      "correlation_id": "1747fc6d16144e76a5290b2dea47bba6",
+      "correlation_id": "481f7bab87484a4fb7823efb5bfc7e35",
       "source_status": "ok"
     }
   },
@@ -2052,7 +2052,7 @@
       "city_slug": "muelheim-an-der-ruhr",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.249376Z",
+      "retrieved_at": "2026-12-12T12:18:54.912621Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2072,10 +2072,10 @@
         "year": 2025
       },
       "content_hash": "5483161663a36d7ae20cb04b1cf26708a4e06ca689ed0235959165287a1cbdf6",
-      "record_id": "00803f9f12511c7666d81190efa7179ce2b059e99caef6e8f1bd8c10e0173a1b"
+      "record_id": "13394b61197e93ed477c087d84c3583a682e3a573b4f4124783de4b3b2912ed9"
     },
     "meta": {
-      "correlation_id": "a65181186c7e44b0aae730c4944e4791",
+      "correlation_id": "7cbea7bea70046b6b338d6332cb30ab1",
       "source_status": "ok"
     }
   },
@@ -2084,7 +2084,7 @@
       "city_slug": "neuss",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.366461Z",
+      "retrieved_at": "2026-12-12T12:18:55.158787Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2104,10 +2104,10 @@
         "year": 2025
       },
       "content_hash": "ea7efc99a619c249e4455667196e0d427f95a1c3318a6a6f4a38b4a521f3dd48",
-      "record_id": "f6c9c5b67082f89b94817cfa411eebb6c828667594aaaf438cfedbb318296f74"
+      "record_id": "c5c8fff3b3429caab938a87ab193635eec7d79b1efca65c60a59063561d5da3e"
     },
     "meta": {
-      "correlation_id": "dfb744aff8cd4c9e85e149ea894a25b5",
+      "correlation_id": "64b9ea3fa4964bf296cfd64e97dee941",
       "source_status": "ok"
     }
   },
@@ -2116,7 +2116,7 @@
       "city_slug": "oberhausen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.570504Z",
+      "retrieved_at": "2026-12-12T12:18:55.399827Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2136,10 +2136,10 @@
         "year": 2025
       },
       "content_hash": "30d4f4cd96e5971a8a10058cf63485cae5576a24619e26c93acc95c6bc904c76",
-      "record_id": "d465a9fb3dd155e19e3f859b83c84383846cb6109c0888d70d8fce9a86e77f96"
+      "record_id": "dfdc6d2ec7dab5761632c01e11d98be6f5f94ac0d7f544fea9985bbf1c7ff828"
     },
     "meta": {
-      "correlation_id": "871e321ea2004c0598f211d52dbc76aa",
+      "correlation_id": "f809a047f22c4ed19de050858333a805",
       "source_status": "ok"
     }
   },
@@ -2148,7 +2148,7 @@
       "city_slug": "offenbach-am-main",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.766529Z",
+      "retrieved_at": "2026-12-12T12:18:55.668557Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2168,10 +2168,10 @@
         "year": 2025
       },
       "content_hash": "361cfd722f52b10496acd4c4a8603a8e8d8b4a3356dc0ca48f62c64f57c4876a",
-      "record_id": "f17540b3cd3e99accb482c019379b2ac0ea788f13f73a9c195f4ee171bfe6ec2"
+      "record_id": "bc1403dd9e597e03b561b2577283843db067e9dcece315514302d7fc66d86bca"
     },
     "meta": {
-      "correlation_id": "71fcd092333649fb893756bab65e8513",
+      "correlation_id": "673366037fa443d0b7646cf6d1f030da",
       "source_status": "ok"
     }
   },
@@ -2180,7 +2180,7 @@
       "city_slug": "oldenburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.845809Z",
+      "retrieved_at": "2026-12-12T12:18:55.911183Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2200,10 +2200,10 @@
         "year": 2025
       },
       "content_hash": "76d25e0357510b018c66d0fad05adcf03ef334b40dc07ebc6a05f0adb054a5b8",
-      "record_id": "5fc82ee8c7d89bae86d4587e0ed039dc834b54b15b7b0d3fbb212c5b60bcad13"
+      "record_id": "b2857700072634e768a418adb8d90c2ea7bd6dec7c8ca6eec9e4a7cebae6f7e3"
     },
     "meta": {
-      "correlation_id": "037b23fb4dfa487099d6882d5199a54d",
+      "correlation_id": "03c542358e684ea1977a5caa41199ee2",
       "source_status": "ok"
     }
   },
@@ -2212,7 +2212,7 @@
       "city_slug": "osnabrueck",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:18.980575Z",
+      "retrieved_at": "2026-12-12T12:18:56.188857Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2232,10 +2232,10 @@
         "year": 2025
       },
       "content_hash": "fffd4975d592782e96af92cf39bd9845aea995f1a245453f2bbdc94ab53b3a4a",
-      "record_id": "75300decea76fe69e9b1927f7756cc6cc1ff0a752c095f1298e7608607ee07f0"
+      "record_id": "74ea300d4101dc4d7675f2883e1be4230ee94b7943aa1869d15e1d52d2875479"
     },
     "meta": {
-      "correlation_id": "c10612ada7c04aabbec70a703e007522",
+      "correlation_id": "01147f46fddd487ca95d8797bbed195b",
       "source_status": "ok"
     }
   },
@@ -2244,7 +2244,7 @@
       "city_slug": "paderborn",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:19.172744Z",
+      "retrieved_at": "2026-12-12T12:18:56.463556Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2264,10 +2264,10 @@
         "year": 2025
       },
       "content_hash": "c4d5d7cc215b4cf7ee3b0ee287e740951c7493b503de1effb0ac0c95b6066ed0",
-      "record_id": "02330d2e1608cb42d0f1781bd8ef112e6af1f254bafd7993f7f64252c9bf3bc3"
+      "record_id": "8194ad54149ca603d495e55a8879dfa83c38144717623a2ff24a82ed4686855e"
     },
     "meta": {
-      "correlation_id": "37aa16df228e47aba9a04ce134ab8486",
+      "correlation_id": "32712aa8ee0441f9a381dc597f7d296f",
       "source_status": "ok"
     }
   },
@@ -2276,7 +2276,7 @@
       "city_slug": "pforzheim",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:19.286819Z",
+      "retrieved_at": "2026-12-12T12:18:56.756500Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2296,10 +2296,10 @@
         "year": 2025
       },
       "content_hash": "facea151c9360670665813b8fdda8a0a123d6a140ca190cbf87f9203bc594a4b",
-      "record_id": "b952825e73f22487e296ca3429ff420fede045fa685ae180a100dcde3071a323"
+      "record_id": "a31e5cfe6608f1a95a5080ee4eedb8e772f8d2b9e18f15f9ad85e9478a446862"
     },
     "meta": {
-      "correlation_id": "5a32e89435d24fd9b548ba3495198aff",
+      "correlation_id": "db82a1196f254fa8829da79e14fb0980",
       "source_status": "ok"
     }
   },
@@ -2308,7 +2308,7 @@
       "city_slug": "recklinghausen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:30.885770Z",
+      "retrieved_at": "2026-12-12T12:18:57.030447Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2328,10 +2328,10 @@
         "year": 2025
       },
       "content_hash": "d3b4b217a625e4f51975ab52e96fdbb46a1aec1b0057ceb3748b194f2062921d",
-      "record_id": "b5d8bdcd07c2c0f0dcd31250033f7a34b27b8b68540adf260d396aa095d137e7"
+      "record_id": "2be56699ecf194181b734451385de380f004e4875d6d5b53890b81053dd2f840"
     },
     "meta": {
-      "correlation_id": "096ccd8aa6cb4c77917bbd024a63c30e",
+      "correlation_id": "37fd605c620b403cb696835ddd7183a7",
       "source_status": "ok"
     }
   },
@@ -2340,7 +2340,7 @@
       "city_slug": "regensburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:31.060536Z",
+      "retrieved_at": "2026-12-12T12:18:57.296347Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2360,10 +2360,10 @@
         "year": 2025
       },
       "content_hash": "837f1ac98defcd9065cee4a1b6d2de6f3a54e2d2b27debb602a9ee2569cafa4d",
-      "record_id": "bf1fbeb7436acf8038cc721037f65eb7530f937e430bdb2e96ed143a9e4d3f81"
+      "record_id": "3bad8425ce4d7f63a5b3bd8f77201f650cc2e9bb51dcc2fa18327f33c99ddaf2"
     },
     "meta": {
-      "correlation_id": "f644d18ac82344f1a9573b8e00f3a8d1",
+      "correlation_id": "31e63dfb6b0045cf8d13aa574f928461",
       "source_status": "ok"
     }
   },
@@ -2372,7 +2372,7 @@
       "city_slug": "remscheid",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:34.406837Z",
+      "retrieved_at": "2026-12-12T12:18:57.575226Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2392,10 +2392,10 @@
         "year": 2025
       },
       "content_hash": "827ee19171bda1dad87ea67969678f0dddc1ad988104fc6ff1ec931c57d15868",
-      "record_id": "f7caa6f60e54195d7d99d10bf3b6ce55715d9311d8584179ec317c012395146e"
+      "record_id": "c800c84e276cd42850da323a22552c7f4e17dfb0dcffd018f78b187f5cd29167"
     },
     "meta": {
-      "correlation_id": "5fc2a3ad2ec04596a2a5162cb91a1ae8",
+      "correlation_id": "d367b8a8f9124b12a35cb231e2f5d0b9",
       "source_status": "ok"
     }
   },
@@ -2404,7 +2404,7 @@
       "city_slug": "reutlingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:34.521491Z",
+      "retrieved_at": "2026-12-12T12:18:57.845716Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2424,10 +2424,10 @@
         "year": 2025
       },
       "content_hash": "738a6e9fe73a82f56959a7c1d575e76c8f7a5fccb12ffbde1a7368bc894df3ab",
-      "record_id": "ccdbcccdabea0f3f0c83b7f03ed157b0a6b1cc5d630fac66245d3610e3a39f40"
+      "record_id": "cb8629954dbd6de2f7725c1e9093b015eed950acdd455a32e5f310da61b317c9"
     },
     "meta": {
-      "correlation_id": "21ff4155c3514840a2cd4cf1b69ca870",
+      "correlation_id": "a0bbdfc793394bb3bc800ffe14f6c65d",
       "source_status": "ok"
     }
   },
@@ -2436,7 +2436,7 @@
       "city_slug": "rostock",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:34.631454Z",
+      "retrieved_at": "2026-12-12T12:18:58.089638Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2456,10 +2456,10 @@
         "year": 2025
       },
       "content_hash": "bddef8c60efb065481f10ad6bc76675f36a21c4c59734809f3dff932cc5a7173",
-      "record_id": "b3e1f3f6cff70dbc1a05353225bfb78092cc9b3bfd772751bb09cb7469b6ff25"
+      "record_id": "4a1928331edcaa08ed39bd88c631b68af827002af39ca6c96ad40cd84a3178ad"
     },
     "meta": {
-      "correlation_id": "850a3779465b46db917b4beec7a80a5a",
+      "correlation_id": "043001a181a34ef2843e96f7e95787fb",
       "source_status": "ok"
     }
   },
@@ -2468,7 +2468,7 @@
       "city_slug": "salzgitter",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:34.745493Z",
+      "retrieved_at": "2026-12-12T12:18:58.371057Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2488,10 +2488,10 @@
         "year": 2025
       },
       "content_hash": "89b5e476df6555045feddbd6c43a9b7d48355eaf6c79e10140cde315c5a72502",
-      "record_id": "685a70f6b4e5723a96ed04d501111d857aa522e182bed0536b2f7a79e20f56fa"
+      "record_id": "2f7015702d9e3943d178d20c719e7b422032aecf50758041a26b780e378b86b8"
     },
     "meta": {
-      "correlation_id": "c5e79381d17d43719ec50c825ef6380c",
+      "correlation_id": "8244237606e54e468139e76a36d8f801",
       "source_status": "ok"
     }
   },
@@ -2500,7 +2500,7 @@
       "city_slug": "siegen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:34.962830Z",
+      "retrieved_at": "2026-12-12T12:18:58.621028Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2520,10 +2520,10 @@
         "year": 2025
       },
       "content_hash": "51a50b7308584690903b80c11ecd51bc6a2d70bc0cef7a3b926943af6d8f6364",
-      "record_id": "2f054ef48e7ceb7b9b110f13bf6f1bb76ee4307b473e6a7ed7458f2f0f724df7"
+      "record_id": "0f1388fb677c7e2b6412c369ac36495d01b469b7cc9b979b4eec5cc4fb421653"
     },
     "meta": {
-      "correlation_id": "1718e40939d741a0bc62eee23f5d4f4e",
+      "correlation_id": "6cc8bd6509284336b9903649be35ca9e",
       "source_status": "ok"
     }
   },
@@ -2532,7 +2532,7 @@
       "city_slug": "solingen",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:35.156317Z",
+      "retrieved_at": "2026-12-12T12:18:58.854326Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2552,10 +2552,10 @@
         "year": 2025
       },
       "content_hash": "3624bb50934bdeb0e06275d1cc1e8467b5756924ee94e7256caede1bee7e7173",
-      "record_id": "2d38f1346eb97adf01ee5bf2407b61225e88ed581f7e9373b5134c0381e003d9"
+      "record_id": "09d06edcb7f8d23baa6187ebdeef3309b24ff22bb31fc5d88df02f09e57bafed"
     },
     "meta": {
-      "correlation_id": "d02785afb10d4bbb9b601a46320e9107",
+      "correlation_id": "5fa5d5276f8d42b3af8e1ef6f56a67f9",
       "source_status": "ok"
     }
   },
@@ -2564,7 +2564,7 @@
       "city_slug": "trier",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:35.353389Z",
+      "retrieved_at": "2026-12-12T12:18:59.081018Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2584,10 +2584,10 @@
         "year": 2025
       },
       "content_hash": "ea01033fbbad8c7e2cd19baca0bea5521de7a0af9494ecc4eb8c2168761cd421",
-      "record_id": "0f44cb6e905ab93333565b547ed0cd60c25db27c7031c8b6772a75183c76b9d3"
+      "record_id": "a1b04e7421ffbbc0453675c635630ebcddbae209c1c4a4fe8dec7acdc6ef024b"
     },
     "meta": {
-      "correlation_id": "3a54644a9c7c4cf7a958db0da135a86a",
+      "correlation_id": "bf6572ef433748cab4052d7bb2df6718",
       "source_status": "ok"
     }
   },
@@ -2596,7 +2596,7 @@
       "city_slug": "ulm",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:35.488795Z",
+      "retrieved_at": "2026-12-12T12:18:59.347546Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2616,10 +2616,10 @@
         "year": 2025
       },
       "content_hash": "f7d8647e819e6fb25c4752f01aa62f258d44fa82f28cde93d475a354e75883d8",
-      "record_id": "afb1d89101eabc23a00fa59b23f3ff235162684273c229c83b2b9c6cba3a4ec7"
+      "record_id": "ee79a00f58f18e7b33f58bae69cb576f5391f5f2fb4ae368797769928d88fe1a"
     },
     "meta": {
-      "correlation_id": "8843ff3db273420ca8b9634bf3ed38c0",
+      "correlation_id": "d49ee60f92854f32a00c81a202e091e2",
       "source_status": "ok"
     }
   },
@@ -2628,7 +2628,7 @@
       "city_slug": "wolfsburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:37.466412Z",
+      "retrieved_at": "2026-12-12T12:18:59.602736Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2648,10 +2648,10 @@
         "year": 2025
       },
       "content_hash": "5a830645acabe77005918c2d8f90d48d8a3ab72fb4711b4f220847e46bcfe6bf",
-      "record_id": "28f8c386fde366ac3362435a089b73e9e93477a728ab89b5883c549be0f33ad3"
+      "record_id": "7712491229bc8550d59a514dc0e447b8e8562ac0b4d985dfd7f2d900b7a22899"
     },
     "meta": {
-      "correlation_id": "96d9667cbd154b17a11475669dc408e7",
+      "correlation_id": "95656c77ebf34de2bf323f162dd0002d",
       "source_status": "ok"
     }
   },
@@ -2660,7 +2660,7 @@
       "city_slug": "wuerzburg",
       "geo": null,
       "observed_at": null,
-      "retrieved_at": "2026-12-06T09:59:37.617687Z",
+      "retrieved_at": "2026-12-12T12:18:59.837473Z",
       "source": "regionalstatistik",
       "license_id": "dl_de_by_2_0",
       "license_tier": "A",
@@ -2680,10 +2680,10 @@
         "year": 2025
       },
       "content_hash": "d9f382e096d2d4181bf3ae85094ec39358f48d8e6bd9d06b97c40a8f8e9028f3",
-      "record_id": "85392588bdfde9c45f6efeb7c78819ea79a741f78dc568457aeb1f331467653d"
+      "record_id": "f075e568dbe0986a11a013282e625b1d5bf294273acc96400687f4b9188c4862"
     },
     "meta": {
-      "correlation_id": "f85585d5cc1044c1a475990d6014a3bd",
+      "correlation_id": "5532989a92b7434d84a815300b0ee8a4",
       "source_status": "ok"
     }
   }

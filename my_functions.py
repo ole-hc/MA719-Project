@@ -1,7 +1,8 @@
 
-def normalize_data(population : int, data : int) -> int:
+def normalize_data(population : pd.Series, data : pd.Series) -> pd.Series:
+    """Works on pandas data frame Series -> all in one call"""
     """Returns the data per 100.000 population"""
-    if population <= 0: return None
+    population = population.mask(population <= 0)
     return (data / population * 100_000)
 
 def get_east_west(state: str) -> str:
