@@ -1,3 +1,4 @@
+import pandas as pd
 
 def normalize_data(population : pd.Series, data : pd.Series) -> pd.Series:
     """Works on pandas data frame Series -> all in one call"""
