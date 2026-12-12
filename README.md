@@ -15,6 +15,7 @@ This repository implements a data analysis using fetching data from https://infr
 
 ## Research question and conclusion
 
-Research question: Are the German federal states of the former GDR (east germany / former soviet controlled) still economically weaker then west german federal states?
+Research question: Are the German federal states of the former GDR (East Germany / formerly Soviet-controlled) still economically weaker than the West German
+federal states?
 
-If you only consider business registrations and deregistrations then yes! While west german federal states have both more registrations and deregistrations the balance (delta between both) is also bigger. This means in west germany more of the registered businesses survive / the amount of businesses is growing faster then in the east. 
+If you only consider business registrations and deregistrations then yes! While West German federal states have both more business registrations and deregistrations the balance (delta between both) is also bigger. This means in West Germany more of the registered businesses survive / the amount of healthy businesses is growing faster then in the former GDR. 
